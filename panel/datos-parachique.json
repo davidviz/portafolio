@@ -1,7 +1,7 @@
 {
   "_lea_esto": "Respaldo y datos de fondo del panel CS PARACHIQUE. El estado de las fichas técnicas ya NO se gobierna aquí: manda la hoja «2 SEGUIMIENTO» del Drive, y las observaciones a fichas, la hoja «3 OBSERVACIONES». Lo que se edite aquí para un código que la hoja mencione, la hoja lo sobrescribe. Todo lo demás —etapas, documentos, expediente, presupuesto, valorización— sí se edita aquí. No edite los dashboard.html a mano: se regeneran y se pierde el cambio.",
   "meta": {
-    "actualizado": "2026-11-18",
+    "actualizado": "2026-11-25",
     "proyecto": "Mejoramiento de los Servicios de Salud del Establecimiento de Salud Parachique",
     "cui": "2571750",
     "ubicacion": "Distrito y provincia de Sechura — Piura",
@@ -1680,6 +1680,60 @@
       "areas": [
         "Equipos electromecánicos",
         "Mobiliario clínico"
+      ],
+      "honorarioNeto": 500
+    },
+    {
+      "id": "CT-IN-028",
+      "flujo": "RECIBIDA",
+      "clase": "INFORME DEL CONTRATISTA",
+      "etapa": "E3",
+      "codigo": "CARTA N° 193-2026 / INFORME N° 027-2026/JCAMF-EQH",
+      "fecha": "2026-11-24",
+      "contraparte": "INGENIERÍA CIVIL MONTAJES S.A. (ICM) — Contratista de obra",
+      "asunto": "Presentación de la ficha técnica del V-1 Ambulancia Rural Tipo I para su aprobación.",
+      "estado": "ATENDIDA",
+      "numeral": "2.3",
+      "membrete": false,
+      "respondidaPor": "INF-SUP-FT-EQ-DLVM-021-261125",
+      "detalle": "Informe N° 027 del 24/11/2026, del Ing. Juan Carlos Augusto Mendiola Florez (CIP 201412), suscrito también por el Residente de Obra Ing. Luis Enrique Santisteban Romero (CIP 81329). 192 folios. Recibida por la Jefatura el 25/11/2026 a las 14:54 h y subida a la carpeta de Drive de cartas pendientes ese día. Toyota Hilux 4x4 C/S Chasis 1GD carrozada por MACROMEDICA S.A., con diecisiete equipos médicos y de radiocomunicación.",
+      "archivo": "CARTA N 193-2026 ICM - Informe 027 - Ficha tecnica V-01 Ambulancia.pdf",
+      "ruta": "3.Sustentos\\",
+      "url": null,
+      "drive": {
+        "sustento": "1FD9nPZbGk7lKbpah6K3xr7O5ZqAvzbu6"
+      },
+      "areas": [
+        "Vehículos",
+        "Equipos biomédicos"
+      ]
+    },
+    {
+      "id": "PR-032",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "etapa": "E3",
+      "codigo": "INF-SUP-FT-EQ-DLVM-021-261125",
+      "fecha": "2026-11-25",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe de Validación de Fichas Técnicas N° 021 — V-1 Ambulancia Rural Tipo I.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.3",
+      "membrete": true,
+      "responde": "CARTA N° 193-2026 / INFORME N° 027-2026/JCAMF-EQH",
+      "detalle": "La ficha del V-1 queda OBSERVADA solo en el A01 de la camilla: la RED LEAF YDC-3G es tipo M y falta el respaldo de que es mejor y más segura que la de tijera. La cabina de PRFV sobre jaula de acero galvanizado se aprueba como mejora, sin consulta, con el certificado de INTRAUNAC y la ISO 9001:2015 de MACROMEDICA; el A06, el A10 y el A16 por equivalencia. El ensayo de 31 J de la estantería y la fijación vertical lateral de la camilla se cumplen antes de la recepción. Se recomienda autorizar la procura del chasis, la carrocería y los dieciséis equipos conformes. 237 de 238 (99 %).",
+      "archivo": "INF-SUP-FT-EQ-DLVM-021-261125_INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\3.Informe de repsuestas\\FT-021-261125\\",
+      "url": null,
+      "drive": {
+        "informe": "1KBwarMHn9QwhWRqJ4lD7J5dDkvj06M8-",
+        "pdf": "1IfBhBPJxWpcUHkfPPwxyxS7y_5IC-t6W",
+        "firmado": "1ALP-SW17UegSadBnat8Wjn50Len22Kb8",
+        "sustento": "1wYCM6SqxVPt3jAWkor_r12SG3Cko-QW-"
+      },
+      "areas": [
+        "Vehículos",
+        "Equipos biomédicos"
       ],
       "honorarioNeto": 500
     }
@@ -6101,6 +6155,36 @@
           "fuente": "Validación de fichas técnicas"
         }
       ]
+    },
+    {
+      "informe": "INF-SUP-FT-EQ-DLVM-021-261125",
+      "documentoAbsuelto": "INFORME N° 027-2026/JCAMF-EQH (24/11/2026) — CARTA N° 193-2026, 192 folios",
+      "materia": "Validación de la ficha técnica del V-1 Ambulancia Rural Tipo I",
+      "observaciones": 1,
+      "extremos": 1,
+      "confirmadas": 1,
+      "trasladadas": 0,
+      "yaAbsueltas": 0,
+      "codigoEvaluado": "V-1",
+      "tipo": "FICHA",
+      "resultado": "Ficha OBSERVADA en el A01 de la camilla; 237 de 238 (99 %).",
+      "naturaleza": "Vehículo, carrocería y mobiliario más diecisiete equipos. Cierra la S10 del cronograma, doce días después de su fecha; solo queda sin presentar el E-130. Se aprueba como mejora, sin consulta al Comité, lo que el expediente pedía en aluminio.",
+      "detalle": [
+        {
+          "obs": "V-1",
+          "equipo": "V-1 — Ambulancia Rural Tipo I",
+          "materia": "Camilla A01: la RED LEAF YDC-3G es tipo M, que admite el A10, pero falta el respaldo de que es mejor y más segura que la de tijera. D01 (ensayo de 31 J) y fijación vertical lateral de la camilla, antes de la recepción.",
+          "nivel": "SUSTANCIAL",
+          "estado": "Por absolver",
+          "ubicacion": "Folios 075, 072 y 073 del Informe N° 027",
+          "extremos": 1,
+          "codigos": [
+            "V-1"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-021-261125",
+          "fuente": "Validación de fichas técnicas"
+        }
+      ]
     }
   ],
   "valorizacion": {
@@ -6180,9 +6264,9 @@
     {
       "nivel": "SUSTANCIAL",
       "reservada": false,
-      "titulo": "El V-1 Ambulancia queda en la última semana del cronograma",
-      "detalle": "El código V-1, Ambulancia Rural Tipo I, concentra S/ 346 833,33, el mayor importe unitario del equipamiento, y su carrozado es el de mayor plazo de fabricación del proyecto. El cronograma aprobado con el INF-SUP-RC-EQ-DLVM-005-260929 lo programa en la S10, el 13/11/2026.",
-      "accion": "El INF-SUP-RC-EQ-DLVM-005-260929 deja constancia de que esa fecha es decisión del Contratista y de que la Supervisión no asume responsabilidad por ampliaciones de plazo que se originen en el plazo de fabricación del V-1."
+      "titulo": "V-1 Ambulancia: ficha observada solo en la camilla",
+      "detalle": "El V-1 concentra S/ 346 833,33 y el carrozado de mayor plazo de fabricación. Su ficha llegó el 25/11/2026 con la CARTA N° 193-2026, doce días después de la S10. El FT-021 la deja OBSERVADA solo en el A01 de la camilla RED LEAF YDC-3G: falta el respaldo de que el tipo M es mejor y más seguro que la tijera. La cabina de PRFV se aprobó como mejora, sin consulta.",
+      "accion": "Autorizar la procura del chasis, la carrocería y los dieciséis equipos conformes. Antes de la recepción: ensayo de 31 J de la estantería y fijación vertical lateral de la camilla. El RC-005 ya dejó el deslinde por el plazo de fabricación."
     },
     {
       "nivel": "CRITICA",
@@ -6195,7 +6279,7 @@
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Plazo de participación vencido el 12/09/2026",
-      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veinticuatro pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019 y el FT-020.",
+      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veinticinco pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020 y el FT-021.",
       "accion": "Formalizar con el CONSORCIO PARACHIQUE la ampliación del plazo de participación, para que los pronunciamientos posteriores al 12/09 queden amparados."
     },
     {
@@ -6220,11 +6304,11 @@
       "accion": "Requerir la corrección del Cuadro N° 01 antes de que sirva de base a acto de aprobación alguno."
     },
     {
-      "nivel": "SUSTANCIAL",
+      "nivel": "LEVE",
       "reservada": false,
-      "titulo": "Cronograma vencido: solo faltan el E-130 y el V-1",
-      "detalle": "El INF-SUP-RC-EQ-DLVM-005-260929 aprobó el cronograma de la CARTA N° 085-2026: 179 códigos en diez entregas semanales, la última el 13/11/2026. Con la CARTA N° 174-2026 hay 177 presentados y están completas la S3, la S4, la S5, la S7, la S8 y la S9. Faltan el E-130 de la S6, que espera al Comité, y el V-1, Ambulancia Rural Tipo I, de la S10, vencida el 13/11/2026. Ninguna carta trae la reprogramación escrita.",
-      "accion": "Obtener del Contratista la fecha escrita de presentación del V-1, Ambulancia Rural Tipo I. El E-130 no se remite hasta que el Comité resuelva su capacidad."
+      "titulo": "Cronograma: solo falta el E-130",
+      "detalle": "El INF-SUP-RC-EQ-DLVM-005-260929 aprobó el cronograma de la CARTA N° 085-2026: 179 códigos en diez entregas semanales, la última el 13/11/2026. Con la CARTA N° 193-2026, que trajo el V-1 doce días después de su semana, hay 178 presentados y están completas todas las semanas salvo la S6, donde falta el E-130.",
+      "accion": "El E-130 no se remite hasta que el Comité resuelva su capacidad."
     },
     {
       "nivel": "LEVE",
@@ -12186,8 +12270,29 @@
       "pu": 346833.33,
       "parcial": 346833.33,
       "fila": 198,
-      "ficha": "SIN PRESENTAR",
-      "obs": null
+      "ficha": "OBSERVADA",
+      "obs": "OBSERVADA. 237 de 238. Camilla A01: la RED LEAF YDC-3G es tipo M (lo admite el A10) y no de tijera; la ventaja la afirma el carrocero, sin respaldo del fabricante, ensayo ni norma. Cabina de PRFV sobre jaula de acero galvanizado aprobada como mejora (INTRAUNAC e ISO 9001:2015), sin consulta; A06 (1GD), A10 (6MT) y A16 (escape a la derecha, hacia abajo) por equivalencia. D01 (ensayo de 31 J) y fijación vertical lateral (C04 y D04) antes de la recepción.",
+      "version": 1,
+      "versiones": 1,
+      "marca": "TOYOTA",
+      "modelo": "HILUX 4X4 C/S CHASIS 1GD · carrocería MACROMEDICA S.A.",
+      "fabricante": "Toyota (chasis) · MACROMEDICA S.A. (carrocería, Lima)",
+      "verificacionWeb": "Consulta del 25/11/2026: no se halló ficha pública del RED LEAF YDC-3G con 50 kg y 181 kg. La antena PCTEL MAXRAD MHB5800 se publica como 5/8 de onda, 144-174 MHz, 3 dB y 200 W.",
+      "cartaContratista": "CARTA N° 193-2026 / INFORME N° 027-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-021-261125",
+      "queFalta": "Camilla A01: documento del fabricante o de un tercero (ensayo o certificado EN 1865-1 u otra norma de camillas de ambulancia, o informe técnico) que acredite que el YDC-3G es mejor y más seguro que la camilla de tijera, o una camilla de tijera que cumpla las demás líneas. Antes de la recepción: ensayo de impacto de 31 J de la estantería y fijación vertical lateral de la camilla.",
+      "itemsEvaluados": 238,
+      "itemsPendientes": "Camilla A01",
+      "fechaEntrega": "2026-11-24",
+      "historial": [
+        {
+          "version": 1,
+          "fecha": "2026-11-24",
+          "carta": "CARTA N° 193-2026 / INFORME N° 027-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-021-261125",
+          "resultado": "OBSERVADA"
+        }
+      ]
     }
   ],
   "presupuesto": {
@@ -12227,11 +12332,11 @@
       "descripcion": "Pronunciamiento sobre cada informe o carta del Contratista que lo requiera.",
       "metrica": {
         "etiqueta": "Cartas contestadas",
-        "hecho": 26,
-        "total": 26,
+        "hecho": 27,
+        "total": 27,
         "unidad": "cartas"
       },
-      "nota": "Los 26 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-020 del 18/11/2026, sobre la CARTA N° 174-2026, que llegó por la carpeta de Drive de la Jefatura. Hasta el FT-018 están entregados a la Jefatura; el FT-019 y el FT-020 están por entregar.",
+      "nota": "Los 27 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-021 del 25/11/2026, sobre la CARTA N° 193-2026 del V-1. Hasta el FT-018 están entregados a la Jefatura; el FT-019, el FT-020 y el FT-021 están por entregar.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
@@ -12246,7 +12351,7 @@
         "total": 179,
         "unidad": "códigos"
       },
-      "nota": "177 de 179 códigos presentados: 169 aprobados, 0 aprobados parcialmente, 8 observados y 0 que no cumplen. Completas la S3, la S4, la S5, la S7, la S8 y la S9. Faltan el E-130 de la S6, que espera al Comité, y el V-1 de la S10. Quedan 2 por presentar.",
+      "nota": "178 de 179 códigos presentados: 169 aprobados, 0 aprobados parcialmente, 9 observados y 0 que no cumplen. Completas todas las semanas salvo la S6, donde falta el E-130, que espera al Comité. Queda 1 por presentar.",
       "responsable": "Contratista ICM S.A."
     },
     {
