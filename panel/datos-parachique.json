@@ -1,7 +1,7 @@
 {
   "_lea_esto": "Respaldo y datos de fondo del panel CS PARACHIQUE. El estado de las fichas técnicas ya NO se gobierna aquí: manda la hoja «2 SEGUIMIENTO» del Drive, y las observaciones a fichas, la hoja «3 OBSERVACIONES». Lo que se edite aquí para un código que la hoja mencione, la hoja lo sobrescribe. Todo lo demás —etapas, documentos, expediente, presupuesto, valorización— sí se edita aquí. No edite los dashboard.html a mano: se regeneran y se pierde el cambio.",
   "meta": {
-    "actualizado": "2026-11-25",
+    "actualizado": "2026-11-28",
     "proyecto": "Mejoramiento de los Servicios de Salud del Establecimiento de Salud Parachique",
     "cui": "2571750",
     "ubicacion": "Distrito y provincia de Sechura — Piura",
@@ -1736,6 +1736,32 @@
         "Equipos biomédicos"
       ],
       "honorarioNeto": 500
+    },
+    {
+      "id": "PR-033",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "codigo": "INF-SUP-MEN-EQ-DLVM-004-261128",
+      "fecha": "2026-11-28",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe Mensual de Supervisión N° 004 — noviembre de 2026.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.2",
+      "membrete": true,
+      "detalle": "Estado de la especialidad al 28/11/2026, periodo del 28/10 al 28/11. Once documentos del Contratista atendidos (FT-012 a FT-021 y RC-006), ninguno en más de un día. Fichas: 178 de 179 presentadas, 169 aprobadas por S/ 2,658,801.45 (85.5 % del presupuesto), 9 observadas por S/ 428,322.88 y 1 sin presentar (E-130); 102 aprobadas en el mes. De las 28 por subsanar de octubre se levantaron 27; ninguna ficha no cumple. Ruta crítica: ocho de los nueve códigos con pre instalación aprobados de manera documentaria; falta validarlos en obra y compatibilizar la lavandería y el D-213 con IIEE e IISS. El Proyectista absolvió el E-130 en 8 L/h y se acepta por prelación; falta la comunicación de la Entidad y la ficha. Valorización S/ 0.00. Cinco gráficos, seis conclusiones y seis recomendaciones. Emitido el 28/11/2026, por entregar a la Jefatura.",
+      "archivo": "INF-SUP-MEN-EQ-DLVM-004-261128_INFORME.docx + _INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\2.Informes Mensuales\\MEN-004-261128\\",
+      "url": null,
+      "etapa": "E2",
+      "drive": {
+        "informe": "1z9SRlTCa4l9CFlvbwQ9ODx7XsxR7C4EJ",
+        "pdf": "1h3hIdM-th24vQIqDj8fgq2MIed020Zge",
+        "firmado": "13J5zdjrdRdKOQPR13b7FO4CwfkfRFRuy"
+      },
+      "areas": [
+        "Transversal / documental"
+      ],
+      "honorarioNeto": 1800
     }
   ],
   "expediente": {
@@ -6292,9 +6318,9 @@
     {
       "nivel": "SUSTANCIAL",
       "reservada": false,
-      "titulo": "El E-130 sigue esperando al Proyectista: sin su respuesta el Contratista no puede presentar la ficha",
-      "detalle": "La capacidad exigible quedó ratificada en 4 litros/h con el INF-SUP-RC-EQ-DLVM-003-260908, pero el Proyectista sostuvo después otra cifra y el asunto se elevó a la Entidad con el INF-SUP-AP-EQ-DLVM-001-260915, para que precise en cuál de sus dos manifestaciones se afirma. Al 27/10/2026, seis semanas después, no hay respuesta. El cronograma lo programaba en la S6, vencida el 16/10/2026: ese atraso no es imputable al Contratista, que no sabe qué equipo ofertar, y tampoco puede cerrarse la pre instalación eléctrica del ambiente (folio 958: 380 V trifásico y 4,000 W para 4 litros/h). El cronograma de la CARTA N° 085-2026 lo denomina de 8 litros/h; el INF-SUP-RC-EQ-DLVM-005-260929 precisa que su aprobación no altera el criterio.",
-      "accion": "Solicitar a la Entidad que reitere al Proyectista el pedido del INF-SUP-AP-EQ-DLVM-001-260915, como recomienda el INF-SUP-MEN-EQ-DLVM-003-261027. Hasta entonces el Contratista no remite la ficha del E-130."
+      "titulo": "El E-130 ya tiene capacidad: 8 L/h; falta que la Entidad lo comunique y la ficha",
+      "detalle": "El Proyectista absolvió la Consulta de Obra N° 06, pedida por la Entidad con la CARTA N° 3309-2026-FOSPIBAY.GG del 21/10/2026, con la CARTA N° 002-2026-EQ-AHG-CSPRCHQ del 26/10/2026: destilador simple de 8 litros/h; el error material está en el Cuadro de Pre Instalaciones y su potencia es referencial. El INF-SUP-MEN-EQ-DLVM-004-261128 lo acepta por prelación: los planos, la EETT del folio 1137 y el metrado ofertado dicen 8 litros/h. Es el único código sin presentar y el único de la ruta crítica sin ficha. El equipo de 8 litros/h consume más que los 4,000 W del folio 958 y necesita agua blanda y agua de refrigeración.",
+      "accion": "Solicitar a la Entidad que comunique por escrito la capacidad de 8 litros/h, con lo que queda sin efecto el criterio de 4 litros/h del RC-003 y del AP-001, y que el Contratista presente la ficha contra toda la EETT del folio 1137 con su plano de pre instalación. Una diferencia de precio, si la reclama, se ve con la Entidad y no detiene la ficha."
     },
     {
       "nivel": "LEVE",
@@ -6308,7 +6334,7 @@
       "reservada": false,
       "titulo": "Cronograma: solo falta el E-130",
       "detalle": "El INF-SUP-RC-EQ-DLVM-005-260929 aprobó el cronograma de la CARTA N° 085-2026: 179 códigos en diez entregas semanales, la última el 13/11/2026. Con la CARTA N° 193-2026, que trajo el V-1 doce días después de su semana, hay 178 presentados y están completas todas las semanas salvo la S6, donde falta el E-130.",
-      "accion": "El E-130 no se remite hasta que el Comité resuelva su capacidad."
+      "accion": "El E-130 se presenta en cuanto la Entidad comunique la capacidad de 8 litros/h absuelta por el Proyectista (INF-SUP-MEN-EQ-DLVM-004-261128)."
     },
     {
       "nivel": "LEVE",
@@ -8719,7 +8745,7 @@
       "parcial": 22894.73,
       "fila": 73,
       "ficha": "SIN PRESENTAR",
-      "obs": "Capacidad exigible ratificada en 4 litros/h por INF-SUP-RC-EQ-DLVM-003-260908. Habilitado para presentar ficha técnica. Pendiente la fe de erratas que uniformice la denominación en el resto del expediente."
+      "obs": "Capacidad absuelta por el Proyectista en 8 litros/h, destilador simple (CARTA N° 002-2026-EQ-AHG-CSPRCHQ del 26/10/2026), y aceptada por prelación con el INF-SUP-MEN-EQ-DLVM-004-261128. Falta la comunicación escrita de la Entidad y la ficha del Contratista, con su plano de pre instalación."
     },
     {
       "cod": "E-191",
@@ -12336,7 +12362,7 @@
         "total": 27,
         "unidad": "cartas"
       },
-      "nota": "Los 27 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-021 del 25/11/2026, sobre la CARTA N° 193-2026 del V-1. Hasta el FT-018 están entregados a la Jefatura; el FT-019, el FT-020 y el FT-021 están por entregar.",
+      "nota": "Los 27 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-021 del 25/11/2026, sobre la CARTA N° 193-2026 del V-1. Hasta el FT-018 están entregados a la Jefatura; el FT-019, el FT-020 y el FT-021 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre: once documentos atendidos, ninguno en más de un día.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
