@@ -1,7 +1,7 @@
 {
   "_lea_esto": "Respaldo y datos de fondo del panel CS PARACHIQUE. El estado de las fichas técnicas ya NO se gobierna aquí: manda la hoja «2 SEGUIMIENTO» del Drive, y las observaciones a fichas, la hoja «3 OBSERVACIONES». Lo que se edite aquí para un código que la hoja mencione, la hoja lo sobrescribe. Todo lo demás —etapas, documentos, expediente, presupuesto, valorización— sí se edita aquí. No edite los dashboard.html a mano: se regeneran y se pierde el cambio.",
   "meta": {
-    "actualizado": "2026-11-28",
+    "actualizado": "2026-12-05",
     "proyecto": "Mejoramiento de los Servicios de Salud del Establecimiento de Salud Parachique",
     "cui": "2571750",
     "ubicacion": "Distrito y provincia de Sechura — Piura",
@@ -1762,6 +1762,62 @@
         "Transversal / documental"
       ],
       "honorarioNeto": 1800
+    },
+    {
+      "id": "CT-IN-029",
+      "flujo": "RECIBIDA",
+      "clase": "INFORME DEL CONTRATISTA",
+      "etapa": "E3",
+      "codigo": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "fecha": "2026-12-02",
+      "contraparte": "INGENIERÍA CIVIL MONTAJES S.A. (ICM) — Contratista de obra",
+      "asunto": "Levantamiento de las observaciones de siete fichas técnicas.",
+      "estado": "ATENDIDA",
+      "numeral": "2.3",
+      "membrete": false,
+      "respondidaPor": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "detalle": "Informe N° 029 del 02/12/2026, del Ing. Juan Carlos Augusto Mendiola Florez (CIP 201412), suscrito también por el Residente de Obra Ing. Luis Enrique Santisteban Romero (CIP 81329). 93 folios. Recibida por la Jefatura el 03/12/2026 a las 13:00 h y subida a la carpeta de Drive de cartas pendientes el 04/12/2026. Versión 2 de E-103, E-159, I-27, M-111, M-48, M-75 y M-97. No presenta códigos nuevos.",
+      "archivo": "CARTA N 207-2026 ICM - Informe 029 - Levantamiento de observaciones de fichas.pdf",
+      "ruta": "3.Sustentos\\",
+      "url": null,
+      "drive": {
+        "sustento": "11MopPQo36mGWebr_RvjZ1FuIaz_W2cW8"
+      },
+      "areas": [
+        "Equipos complementarios",
+        "Mobiliario clínico",
+        "Instrumental médico"
+      ]
+    },
+    {
+      "id": "PR-034",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "etapa": "E3",
+      "codigo": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "fecha": "2026-12-05",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe de Validación de Fichas Técnicas N° 022 — levantamiento de siete fichas.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.3",
+      "membrete": true,
+      "responde": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "detalle": "Se APRUEBAN las siete fichas en su versión 2: E-103, E-159, I-27, M-111, M-48, M-75 y M-97. 81 de 81 (100 %). El A08 del E-103 se aprueba con la balanza configurada a 120 kg y 20 g de división, dentro del 1/6000 que declara T-Scale. El M-75 cambia a la cama MEDIMATIC MCA-01103, de fabricación nacional. La plancha de 1,45 mm del M-75 y del M-97 se acepta como mejora con el certificado de Aceros Arequipa.",
+      "archivo": "INF-SUP-FT-EQ-DLVM-022-261205_INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\3.Informe de repsuestas\\FT-022-261205\\",
+      "url": null,
+      "drive": {
+        "informe": "1s8P17fYMCOq6xEjmtZsQq7ed0PlmGC5J",
+        "pdf": "1jkb5fTgtRzFm4wXHg0JIp4XWP2ZTRJk9",
+        "firmado": "16H6Wyzu8XfbcuqGQS4Rxvi-wGtt2CBzj",
+        "sustento": "1TBEYlBweOT6upVjLtEMuapJzBap1l_1M"
+      },
+      "areas": [
+        "Equipos complementarios",
+        "Mobiliario clínico",
+        "Instrumental médico"
+      ],
+      "honorarioNeto": 500
     }
   ],
   "expediente": {
@@ -5463,7 +5519,7 @@
           "equipo": "I-27 — Set instrumental para diagnostico odontológico",
           "materia": "OBSERVADA. 11 de 13. En el folio 016 se marcan los espejos de rodio 4903/4RO y 5RO, y la DJ promete cóncavos.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque I-27 del Informe N° 021",
           "extremos": 2,
           "codigos": [
@@ -5731,7 +5787,7 @@
           "equipo": "M-48 — Taburete metálico fijo con asiento giratorio",
           "materia": "OBSERVADA. 10 de 10, pero la ficha de MEDIMATIC rotula el taburete fijo con el modelo del M-47 y el Anexo dice MWE-289.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque M-48 del Informe N° 024",
           "extremos": 1,
           "codigos": [
@@ -6115,7 +6171,7 @@
           "equipo": "E-103 — Balanza de plataforma digital, fuerza 100 kg",
           "materia": "OBSERVADA. 12 de 13. A08: los 10 g los declara solo la cotización de un vendedor local; el manual de T-Scale da 1/6000, que a 150 kg son 25 g frente a los 20 g pedidos.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque E-103 del Informe N° 025",
           "extremos": 1,
           "codigos": [
@@ -6129,7 +6185,7 @@
           "equipo": "E-159 — Refrigeradora de 4P3",
           "materia": "OBSERVADA. 10 de 11. A03: la ficha de Miray dice «Llave de seguridad: No» y el seguro externo de cable no lo identifica ni lo suscribe nadie. 199 L aceptados frente a 4 pies cúbicos.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque E-159 del Informe N° 025",
           "extremos": 1,
           "codigos": [
@@ -6143,7 +6199,7 @@
           "equipo": "M-111 — Coche para transporte de ropa limpia.",
           "materia": "OBSERVADA. 9 de 10. A04: el certificado marcado para la plancha de 1/8\" de los timones es AISI 201 (fila 6, 3 mm), no el 304 del C01.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque M-111 del Informe N° 025",
           "extremos": 1,
           "codigos": [
@@ -6157,7 +6213,7 @@
           "equipo": "M-75 — Cama clinica rodable para adultos",
           "materia": "OBSERVADA. 12 de 12. S/M, de China, sin ningún documento del fabricante: falta identificar fabricante y modelo.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque M-75 del Informe N° 025",
           "extremos": 1,
           "codigos": [
@@ -6171,7 +6227,7 @@
           "equipo": "M-97 — Mesa metálica para exámenes y cambiar pañales",
           "materia": "OBSERVADA. 11 de 12. A03: el certificado marcado para el pedestal es de plancha de 1,00 mm y la ficha dice 1,2 mm.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-022-261205: ficha aprobada en la versión 2",
           "ubicacion": "Bloque M-97 del Informe N° 025",
           "extremos": 1,
           "codigos": [
@@ -6211,6 +6267,120 @@
           "fuente": "Validación de fichas técnicas"
         }
       ]
+    },
+    {
+      "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "documentoAbsuelto": "INFORME N° 029-2026/JCAMF-EQH (02/12/2026) — CARTA N° 207-2026, 93 folios",
+      "materia": "Levantamiento de las observaciones de siete fichas técnicas",
+      "observaciones": 0,
+      "extremos": 0,
+      "confirmadas": 0,
+      "trasladadas": 0,
+      "yaAbsueltas": 0,
+      "codigoEvaluado": "7 códigos",
+      "tipo": "FICHA",
+      "resultado": "7 fichas APROBADAS en la versión 2; 81 de 81 (100 %).",
+      "naturaleza": "Cuarto levantamiento en lote. Cierra las cinco observaciones del FT-020, la del I-27 del FT-016 y la del M-48 del FT-017. Quedan observados solo el D-104 y el V-1, y sin presentar el E-130.",
+      "detalle": [
+        {
+          "obs": "OK",
+          "equipo": "E-103 — Balanza de plataforma digital, fuerza 100 kg",
+          "materia": "Ficha aprobada en la versión 2. A08 con la declaración jurada de SERVICIOS GENERALES JEAZ: balanza configurada y calibrada a 120 kg con división de 20 g, las 6000 divisiones (OIML) que declara T-Scale para el indicador BW. Se verifica en la recepción con pesas patrón.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque E-103 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "E-103"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "E-159 — Refrigeradora de 4P3",
+          "materia": "Ficha aprobada en la versión 2. A03 con la declaración jurada de BIOMEDICAL CARE SYSTEMS: seguro externo de cable con llave, entregado instalado y sin afectar la garantía.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque E-159 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "E-159"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "I-27 — Set instrumental para diagnostico odontológico",
+          "materia": "Ficha aprobada en la versión 2. B06 y B07 con los espejos cóncavos 4903/4MA y 4903/5MA, marcados en el catálogo de MEDESY y nombrados en la declaración jurada de MEDICAL HEALTHCARE.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque I-27 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "I-27"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "M-111 — Coche para transporte de ropa limpia.",
+          "materia": "Ficha aprobada en la versión 2. A04 con la declaración jurada de MEDI MATIC: timones de plancha de 1/8\" en AISI 304-2B.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque M-111 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "M-111"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "M-48 — Taburete metálico fijo con asiento giratorio",
+          "materia": "Ficha aprobada en la versión 2. La ficha de MEDIMATIC ya dice MWE-289, el mismo modelo del Anexo N° 1 y del Cuadro N° 1.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque M-48 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "M-48"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "M-75 — Cama clinica rodable para adultos",
+          "materia": "Ficha aprobada en la versión 2. Cambia a la cama MEDIMATIC MCA-01103, de fabricación nacional, con ficha y carta de MEDI MATIC; sus doce requerimientos se evaluaron de nuevo. A04 en plancha LAF de 1,45 mm como mejora, con certificado de Aceros Arequipa.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque M-75 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "M-75"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "M-97 — Mesa metálica para exámenes y cambiar pañales",
+          "materia": "Ficha aprobada en la versión 2. A03 con el pedestal de 1,45 mm que declara MEDIMATIC y respalda el certificado de Aceros Arequipa, aceptado como mejora.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque M-97 del Informe N° 029",
+          "extremos": null,
+          "codigos": [
+            "M-97"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "fuente": "Validación de fichas técnicas"
+        }
+      ]
     }
   ],
   "valorizacion": {
@@ -6231,7 +6401,7 @@
       {
         "requisito": "Aprobación de las EETT por la Entidad",
         "estado": "PENDIENTE",
-        "nota": "46 asuntos siguen pendientes de pronunciamiento del Proyectista. De las fichas técnicas, 169 de 179 cuentan con aprobación de la Supervisión, que no sustituye la aprobación de las EETT por la Entidad."
+        "nota": "46 asuntos siguen pendientes de pronunciamiento del Proyectista. De las fichas técnicas, 176 de 179 cuentan con aprobación de la Supervisión, que no sustituye la aprobación de las EETT por la Entidad."
       },
       {
         "requisito": "Planos de preinstalación emitidos por el Contratista",
@@ -6305,7 +6475,7 @@
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Plazo de participación vencido el 12/09/2026",
-      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veinticinco pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020 y el FT-021.",
+      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veintiséis pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021 y el FT-022.",
       "accion": "Formalizar con el CONSORCIO PARACHIQUE la ampliación del plazo de participación, para que los pronunciamientos posteriores al 12/09 queden amparados."
     },
     {
@@ -9018,20 +9188,20 @@
       "pu": 1945.31,
       "parcial": 1945.31,
       "fila": 84,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 12 de 13. A08: los 10 g los declara solo la cotización de un vendedor local; el manual de T-Scale da 1/6000, que a 150 kg son 25 g frente a los 20 g pedidos.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. A08 con la declaración jurada de SERVICIOS GENERALES JEAZ: balanza configurada y calibrada a 120 kg con división de 20 g, las 6000 divisiones (OIML) que declara T-Scale para el indicador BW. Se verifica en la recepción con pesas patrón.",
+      "version": 2,
+      "versiones": 2,
       "marca": "T-SCALE",
       "modelo": "BW",
       "fabricante": "T-Scale (China)",
       "verificacionWeb": "Consulta del 18/11/2026: no se halló publicación de T-Scale de la BW con plataforma de 52 x 42 cm y 150 kg x 10 g. El manual del indicador BW (folio 003) da 1/6000 OIML; la cotización es de Servicios Generales JEAZ, de Chepén.",
-      "cartaContratista": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-020-261118",
-      "queFalta": "Carta de T-Scale o de su distribuidor autorizado con la división de lectura de 20 g o menos y capacidad de 100 kg o más (por ejemplo, 120 kg x 20 g).",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 13,
-      "itemsPendientes": "A08",
-      "fechaEntrega": "2026-11-17",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -9039,6 +9209,13 @@
           "carta": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-020-261118",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -9050,20 +9227,20 @@
       "pu": 2763.11,
       "parcial": 5526.21,
       "fila": 85,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 10 de 11. A03: la ficha de Miray dice «Llave de seguridad: No» y el seguro externo de cable no lo identifica ni lo suscribe nadie. 199 L aceptados frente a 4 pies cúbicos.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. A03 con la declaración jurada de BIOMEDICAL CARE SYSTEMS: seguro externo de cable con llave, entregado instalado y sin afectar la garantía.",
+      "version": 2,
+      "versiones": 2,
       "marca": "MIRAY",
       "modelo": "RM-206HID",
       "fabricante": "Miray (China)",
       "verificacionWeb": "Hiraoka publica la Miray RM-206HID (consulta del 18/11/2026): top freezer de 199 L, No Frost, 146,5 x 54,5 x 59 cm.",
-      "cartaContratista": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-020-261118",
-      "queFalta": "Declaración jurada del proveedor que identifique el seguro con llave, se obligue a entregarlo instalado y declare que no afecta la garantía.",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 11,
-      "itemsPendientes": "A03",
-      "fechaEntrega": "2026-11-17",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -9071,6 +9248,13 @@
           "carta": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-020-261118",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -9722,20 +9906,20 @@
       "pu": 3682.14,
       "parcial": 3682.14,
       "fila": 109,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 11 de 13. En el folio 016 se marcan los espejos de rodio 4903/4RO y 5RO, y la DJ promete cóncavos.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. B06 y B07 con los espejos cóncavos 4903/4MA y 4903/5MA, marcados en el catálogo de MEDESY y nombrados en la declaración jurada de MEDICAL HEALTHCARE.",
+      "version": 2,
+      "versiones": 2,
       "marca": "MEDESY y MEDSTEP",
       "modelo": "Set diagnóstico odontológico",
       "fabricante": null,
       "verificacionWeb": null,
-      "cartaContratista": "CARTA N° 163-2026 / INFORME N° 021-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-016-261111",
-      "queFalta": "Declaración jurada que designe los espejos cóncavos 4903/4MA y 4903/5MA de MEDESY (folio 016) y se obligue a entregarlos.",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 13,
-      "itemsPendientes": "B06 y B07",
-      "fechaEntrega": "2026-11-05",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -9743,6 +9927,13 @@
           "carta": "CARTA N° 163-2026 / INFORME N° 021-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-016-261111",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -11208,20 +11399,20 @@
       "pu": 3884.34,
       "parcial": 3884.34,
       "fila": 161,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 9 de 10. A04: el certificado marcado para la plancha de 1/8\" de los timones es AISI 201 (fila 6, 3 mm), no el 304 del C01.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. A04 con la declaración jurada de MEDI MATIC: timones de plancha de 1/8\" en AISI 304-2B.",
+      "version": 2,
+      "versiones": 2,
       "marca": "MEDIMATIC",
       "modelo": "MRO-00164",
       "fabricante": null,
       "verificacionWeb": null,
-      "cartaContratista": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-020-261118",
-      "queFalta": "Certificado de plancha AISI 304 de 3 mm o declaración de MEDI MATIC que precise el grado de los timones.",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 10,
-      "itemsPendientes": "A04",
-      "fechaEntrega": "2026-11-17",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -11229,6 +11420,13 @@
           "carta": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-020-261118",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -11624,20 +11822,20 @@
       "pu": 291.8,
       "parcial": 583.61,
       "fila": 174,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 10 de 10, pero la ficha de MEDIMATIC rotula el taburete fijo con el modelo del M-47 y el Anexo dice MWE-289.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. La ficha de MEDIMATIC ya dice MWE-289, el mismo modelo del Anexo N° 1 y del Cuadro N° 1.",
+      "version": 2,
+      "versiones": 2,
       "marca": "MEDIMATIC",
-      "modelo": "MWE-289 (Anexo) / MTB-10460 (ficha)",
+      "modelo": "MWE-289",
       "fabricante": null,
       "verificacionWeb": null,
-      "cartaContratista": "CARTA N° 165-2026 / INFORME N° 024-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-017-261111",
-      "queFalta": "Ficha de MEDIMATIC corregida con el modelo del taburete fijo, el mismo del Cuadro N° 1 y del Anexo N° 1.",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 10,
-      "itemsPendientes": "Modelo declarado",
-      "fechaEntrega": "2026-11-09",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -11645,6 +11843,13 @@
           "carta": "CARTA N° 165-2026 / INFORME N° 024-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-017-261111",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -11880,20 +12085,20 @@
       "pu": 8043.69,
       "parcial": 16087.37,
       "fila": 182,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 12 de 12. S/M, de China, sin ningún documento del fabricante: falta identificar fabricante y modelo.",
-      "version": 1,
-      "versiones": 1,
-      "marca": "S/M",
-      "modelo": "S/M",
-      "fabricante": null,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. Cambia a la cama MEDIMATIC MCA-01103, de fabricación nacional, con ficha y carta de MEDI MATIC; sus doce requerimientos se evaluaron de nuevo. A04 en plancha LAF de 1,45 mm como mejora, con certificado de Aceros Arequipa.",
+      "version": 2,
+      "versiones": 2,
+      "marca": "MEDIMATIC",
+      "modelo": "MCA-01103",
+      "fabricante": "MEDI MATIC S.A.C. (Lima, fabricación nacional)",
       "verificacionWeb": null,
-      "cartaContratista": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-020-261118",
-      "queFalta": "Ficha o catálogo del fabricante con la marca y el modelo, los mismos que declare el Anexo N° 1.",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 12,
-      "itemsPendientes": "Fabricante y modelo",
-      "fechaEntrega": "2026-11-17",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -11901,6 +12106,13 @@
           "carta": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-020-261118",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -12232,20 +12444,20 @@
       "pu": 2008.8,
       "parcial": 10043.98,
       "fila": 193,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 11 de 12. A03: el certificado marcado para el pedestal es de plancha de 1,00 mm y la ficha dice 1,2 mm.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. A03 con el pedestal de 1,45 mm que declara MEDIMATIC y respalda el certificado de Aceros Arequipa, aceptado como mejora.",
+      "version": 2,
+      "versiones": 2,
       "marca": "MEDIMATIC",
       "modelo": "MES-01006",
       "fabricante": null,
       "verificacionWeb": null,
-      "cartaContratista": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-020-261118",
-      "queFalta": "Certificado de plancha LAF de 1,2 mm o declaración de MEDI MATIC que precise el espesor del pedestal.",
+      "cartaContratista": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-022-261205",
+      "queFalta": null,
       "itemsEvaluados": 12,
-      "itemsPendientes": "A03",
-      "fechaEntrega": "2026-11-17",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-02",
       "historial": [
         {
           "version": 1,
@@ -12253,6 +12465,13 @@
           "carta": "CARTA N° 174-2026 / INFORME N° 025-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-020-261118",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-02",
+          "carta": "CARTA N° 207-2026 / INFORME N° 029-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-022-261205",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -12358,11 +12577,11 @@
       "descripcion": "Pronunciamiento sobre cada informe o carta del Contratista que lo requiera.",
       "metrica": {
         "etiqueta": "Cartas contestadas",
-        "hecho": 27,
-        "total": 27,
+        "hecho": 28,
+        "total": 28,
         "unidad": "cartas"
       },
-      "nota": "Los 27 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-021 del 25/11/2026, sobre la CARTA N° 193-2026 del V-1. Hasta el FT-018 están entregados a la Jefatura; el FT-019, el FT-020 y el FT-021 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre: once documentos atendidos, ninguno en más de un día.",
+      "nota": "Los 28 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-022 del 05/12/2026, sobre la CARTA N° 207-2026, con siete levantamientos. Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-022 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
@@ -12373,11 +12592,11 @@
       "descripcion": "Aprobación de la ficha técnica de cada código de equipo del expediente.",
       "metrica": {
         "etiqueta": "Fichas técnicas aprobadas",
-        "hecho": 169,
+        "hecho": 176,
         "total": 179,
         "unidad": "códigos"
       },
-      "nota": "178 de 179 códigos presentados: 169 aprobados, 0 aprobados parcialmente, 9 observados y 0 que no cumplen. Completas todas las semanas salvo la S6, donde falta el E-130, que espera al Comité. Queda 1 por presentar.",
+      "nota": "178 de 179 códigos presentados: 176 aprobados, 0 aprobados parcialmente, 2 observados (D-104 y V-1) y 0 que no cumplen. Completas todas las semanas salvo la S6, donde falta el E-130. Queda 1 por presentar.",
       "responsable": "Contratista ICM S.A."
     },
     {
