@@ -1,7 +1,7 @@
 {
   "_lea_esto": "Respaldo y datos de fondo del panel CS PARACHIQUE. El estado de las fichas técnicas ya NO se gobierna aquí: manda la hoja «2 SEGUIMIENTO» del Drive, y las observaciones a fichas, la hoja «3 OBSERVACIONES». Lo que se edite aquí para un código que la hoja mencione, la hoja lo sobrescribe. Todo lo demás —etapas, documentos, expediente, presupuesto, valorización— sí se edita aquí. No edite los dashboard.html a mano: se regeneran y se pierde el cambio.",
   "meta": {
-    "actualizado": "2026-12-05",
+    "actualizado": "2026-12-18",
     "proyecto": "Mejoramiento de los Servicios de Salud del Establecimiento de Salud Parachique",
     "cui": "2571750",
     "ubicacion": "Distrito y provincia de Sechura — Piura",
@@ -1816,6 +1816,114 @@
         "Equipos complementarios",
         "Mobiliario clínico",
         "Instrumental médico"
+      ],
+      "honorarioNeto": 500
+    },
+    {
+      "id": "CT-IN-030",
+      "flujo": "RECIBIDA",
+      "clase": "INFORME DEL CONTRATISTA",
+      "etapa": "E4",
+      "codigo": "CARTA N° 226-2026 / INFORME N° 030-2026/JCAMF-EQH",
+      "fecha": "2026-12-17",
+      "contraparte": "INGENIERÍA CIVIL MONTAJES S.A. (ICM) — Contratista de obra",
+      "asunto": "Planos de pre instalación de Lavandería: E-210, E-54 y E-56.",
+      "estado": "ATENDIDA",
+      "numeral": "2.3",
+      "membrete": false,
+      "respondidaPor": "INF-SUP-FT-EQ-DLVM-023-261218",
+      "detalle": "Informe N° 030 del 17/12/2026, con las láminas A-01 a A-04 de SERFAC. 9 folios. Recibida por la Jefatura el 18/12/2026 a las 11:00 h y subida ese día a la carpeta de Drive de cartas pendientes.",
+      "archivo": "CARTA N 226-2026 ICM - Informe 030 - Plano de pre instalacion E-210 E-54 E-56.pdf",
+      "ruta": "3.Sustentos\\",
+      "url": null,
+      "drive": {
+        "sustento": "1_pa9zV1nS9_-3Ss_u9CeHLD5PXkjLIjc"
+      },
+      "areas": [
+        "Equipos electromecánicos"
+      ]
+    },
+    {
+      "id": "PR-035",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "etapa": "E4",
+      "codigo": "INF-SUP-FT-EQ-DLVM-023-261218",
+      "fecha": "2026-12-18",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe de Validación de Planos de Pre Instalación N° 023 — Lavandería: E-210, E-54 y E-56.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.3",
+      "membrete": true,
+      "responde": "CARTA N° 226-2026 / INFORME N° 030-2026/JCAMF-EQH",
+      "detalle": "Se APRUEBAN de manera documentaria las láminas A-01 a A-04. Se precisan antes de ejecutar los puntos de agua blanda de la lavadora, el neutro y la protección de la secadora y el punto de agua de la planchadora. La planta no dibuja dos M-60, el M-6, el M-40 y el M-117, que siguen siendo exigibles. Las fichas no cambian.",
+      "archivo": "INF-SUP-FT-EQ-DLVM-023-261218_INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\3.Informe de repsuestas\\FT-023-261218\\",
+      "url": null,
+      "drive": {
+        "informe": "1YabtTePy9-pmbvHcfSC8nY7Bw4ffsBLO",
+        "pdf": "1CAPzL3KTLnZvcSVNDyNnWTmxjjJRW9Ob",
+        "firmado": "1Fqjk5_2rERpAjYtOHkC0L02BPQIhIn7_",
+        "sustento": "1sg-8R4rRuJHk4ptWyAo8sfocHBwsW_KP"
+      },
+      "areas": [
+        "Equipos electromecánicos"
+      ],
+      "honorarioNeto": 500
+    },
+    {
+      "id": "CT-IN-031",
+      "flujo": "RECIBIDA",
+      "clase": "INFORME DEL CONTRATISTA",
+      "etapa": "E4",
+      "codigo": "CARTA N° 227-2026 / INFORME N° 031-2026/JCAMF-EQH",
+      "fecha": "2026-12-18",
+      "contraparte": "INGENIERÍA CIVIL MONTAJES S.A. (ICM) — Contratista de obra",
+      "asunto": "Planos de pre instalación de D-18, M-152, D-148 y M-9.",
+      "estado": "ATENDIDA",
+      "numeral": "2.3",
+      "membrete": false,
+      "respondidaPor": "INF-SUP-FT-EQ-DLVM-024-261218",
+      "detalle": "Informe N° 031 del 18/12/2026, con un plano por código. 9 folios. Recibida por la Jefatura el 18/12/2026 a las 11:01 h y subida ese día a la carpeta de Drive de cartas pendientes.",
+      "archivo": "CARTA N 227-2026 ICM - Informe 031 - Plano de pre instalacion D-18 M-152 D-148 M-9.pdf",
+      "ruta": "3.Sustentos\\",
+      "url": null,
+      "drive": {
+        "sustento": "1Vo7ZTU1qvFZOjgGcPqV4TFK0oHHyIMFM"
+      },
+      "areas": [
+        "Equipos biomédicos",
+        "Equipos complementarios",
+        "Mobiliario administrativo"
+      ]
+    },
+    {
+      "id": "PR-036",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "etapa": "E4",
+      "codigo": "INF-SUP-FT-EQ-DLVM-024-261218",
+      "fecha": "2026-12-18",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe de Validación de Planos de Pre Instalación N° 024 — D-18, M-152, D-148 y M-9.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.3",
+      "membrete": true,
+      "responde": "CARTA N° 227-2026 / INFORME N° 031-2026/JCAMF-EQH",
+      "detalle": "Se APRUEBAN de manera documentaria los cuatro planos. Queda por definir en obra la ubicación de dos monitores D-18, tres negatoscopios D-148 y veinticinco perchas M-9, los refuerzos para drywall y el punto de datos del D-18. Las fichas no cambian.",
+      "archivo": "INF-SUP-FT-EQ-DLVM-024-261218_INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\3.Informe de repsuestas\\FT-024-261218\\",
+      "url": null,
+      "drive": {
+        "informe": "1Ktn-UmhqYJPFRP-zppqRjwfhvcfI6xfB",
+        "pdf": "1Fvd-yQY5l1VzGU8XvpNRbWj6HTbWlj-R",
+        "firmado": "1OM_S1AVGB3w7tJ-dk6KZ25KUcX2SP1s4",
+        "sustento": "14G5FzQxups3EvjyC2w7-dDPTOAk-iMvi"
+      },
+      "areas": [
+        "Equipos biomédicos",
+        "Equipos complementarios",
+        "Mobiliario administrativo"
       ],
       "honorarioNeto": 500
     }
@@ -6381,6 +6489,136 @@
           "fuente": "Validación de fichas técnicas"
         }
       ]
+    },
+    {
+      "informe": "INF-SUP-FT-EQ-DLVM-023-261218",
+      "documentoAbsuelto": "INFORME N° 030-2026/JCAMF-EQH (17/12/2026) — CARTA N° 226-2026, 9 folios",
+      "materia": "Planos de pre instalación de E-210, E-54 y E-56",
+      "observaciones": 0,
+      "extremos": 0,
+      "confirmadas": 0,
+      "trasladadas": 0,
+      "yaAbsueltas": 0,
+      "codigoEvaluado": "3 códigos",
+      "tipo": "FICHA",
+      "resultado": "3 planos aprobados de manera documentaria.",
+      "naturaleza": "Planos de pre instalación. No modifica las fichas, que siguen aprobadas.",
+      "detalle": [
+        {
+          "obs": "OK",
+          "equipo": "E-210 — Lavadora centrifuga industrial de 8 Kg. aproximadamente.",
+          "materia": "Láminas A-01 y A-04 aprobadas de manera documentaria. Se precisa el número de puntos de agua blanda: la lámina dibuja dos y la leyenda dice uno.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del E-210, CARTA N° 226-2026",
+          "extremos": null,
+          "codigos": [
+            "E-210"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-023-261218",
+          "fuente": "Validación de planos"
+        },
+        {
+          "obs": "OK",
+          "equipo": "E-56 — Secadora de ropa industrial de 6 kilos aproximadamente.",
+          "materia": "Lámina A-02 aprobada de manera documentaria. El neutro y la protección de la acometida se precisan con Instalaciones Eléctricas.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del E-56, CARTA N° 226-2026",
+          "extremos": null,
+          "codigos": [
+            "E-56"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-023-261218",
+          "fuente": "Validación de planos"
+        },
+        {
+          "obs": "OK",
+          "equipo": "E-54 — Planchadora con aspirante",
+          "materia": "Lámina A-03 aprobada de manera documentaria. El punto de agua blanda es una recomendación del proveedor y lo define Instalaciones Sanitarias.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del E-54, CARTA N° 226-2026",
+          "extremos": null,
+          "codigos": [
+            "E-54"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-023-261218",
+          "fuente": "Validación de planos"
+        }
+      ]
+    },
+    {
+      "informe": "INF-SUP-FT-EQ-DLVM-024-261218",
+      "documentoAbsuelto": "INFORME N° 031-2026/JCAMF-EQH (18/12/2026) — CARTA N° 227-2026, 9 folios",
+      "materia": "Planos de pre instalación de D-18, M-152, D-148 y M-9",
+      "observaciones": 0,
+      "extremos": 0,
+      "confirmadas": 0,
+      "trasladadas": 0,
+      "yaAbsueltas": 0,
+      "codigoEvaluado": "4 códigos",
+      "tipo": "FICHA",
+      "resultado": "4 planos aprobados de manera documentaria.",
+      "naturaleza": "Planos de pre instalación. No modifica las fichas, que siguen aprobadas.",
+      "detalle": [
+        {
+          "obs": "OK",
+          "equipo": "D-18 — Monitor de funciones vitales de 5 parámetros",
+          "materia": "Plano aprobado de manera documentaria. Agrega la toma y los datos eléctricos a la lámina PR-01; falta definir en obra Dilatación, Observación, el punto de datos y el refuerzo.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del D-18, CARTA N° 227-2026",
+          "extremos": null,
+          "codigos": [
+            "D-18"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-024-261218",
+          "fuente": "Validación de planos"
+        },
+        {
+          "obs": "OK",
+          "equipo": "M-152 — Silla de partos multifuncional",
+          "materia": "Plano de Sala de Partos aprobado de manera documentaria. Falta la altura del tomacorriente.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del M-152, CARTA N° 227-2026",
+          "extremos": null,
+          "codigos": [
+            "M-152"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-024-261218",
+          "fuente": "Validación de planos"
+        },
+        {
+          "obs": "OK",
+          "equipo": "D-148 — Negatoscopio de 2 campos",
+          "materia": "Plano aprobado de manera documentaria como detalle típico. La ubicación de las tres unidades y el refuerzo para drywall se definen en obra.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del D-148, CARTA N° 227-2026",
+          "extremos": null,
+          "codigos": [
+            "D-148"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-024-261218",
+          "fuente": "Validación de planos"
+        },
+        {
+          "obs": "OK",
+          "equipo": "M-9 — Percha metálica de pared con 4 ganchos",
+          "materia": "Plano aprobado de manera documentaria, con refuerzo de madera para drywall. La ubicación de las veinticinco unidades se marca en obra.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Plano del M-9, CARTA N° 227-2026",
+          "extremos": null,
+          "codigos": [
+            "M-9"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-024-261218",
+          "fuente": "Validación de planos"
+        }
+      ]
     }
   ],
   "valorizacion": {
@@ -6475,7 +6713,7 @@
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Plazo de participación vencido el 12/09/2026",
-      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veintiséis pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021 y el FT-022.",
+      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veintiocho pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021, el FT-022, el FT-023 y el FT-024.",
       "accion": "Formalizar con el CONSORCIO PARACHIQUE la ampliación del plazo de participación, para que los pronunciamientos posteriores al 12/09 queden amparados."
     },
     {
@@ -6517,22 +6755,22 @@
       "nivel": "LEVE",
       "reservada": false,
       "titulo": "Pre instalación del D-18 y del D-41: aprobada de manera documentaria, falta validarla en obra",
-      "detalle": "El INF-SUP-FT-EQ-DLVM-013-261104 aprobó de manera documentaria la lámina PR-01 del D-18 y la guía de Dabi Atlante del D-41. Esa aprobación no valida su compatibilidad con la obra. La lámina desarrolla la unidad del Tópico de Emergencias; las otras dos van en la Sala de Dilatación y la Sala de Observación, y faltan la toma estabilizada, el punto de datos y la carga del rack de pared. La guía del D-41 da las cotas respecto del eje del sillón, sin ubicarlas en el consultorio, y no trae el punto de la compresora ni la línea de aire.",
+      "detalle": "El INF-SUP-FT-EQ-DLVM-013-261104 aprobó de manera documentaria la lámina PR-01 del D-18 y la guía de Dabi Atlante del D-41. Esa aprobación no valida su compatibilidad con la obra. La lámina desarrolla la unidad del Tópico de Emergencias; las otras dos van en la Sala de Dilatación y la Sala de Observación, y faltan la toma estabilizada, el punto de datos y la carga del rack de pared. La guía del D-41 da las cotas respecto del eje del sillón, sin ubicarlas en el consultorio, y no trae el punto de la compresora ni la línea de aire. El 18/12/2026 el INF-SUP-FT-EQ-DLVM-024-261218 aprobó de manera documentaria el plano del D-18 con la toma y sus datos eléctricos; siguen por definir las otras dos ubicaciones, el punto de datos y el refuerzo.",
       "accion": "Comprobar que el Contratista entregue los planos a su ingeniero de campo y los valide con las demás especialidades antes de ejecutar en obra los puntos, los refuerzos y los anclajes, como dispone la recomendación TERCERA del INF-SUP-FT-EQ-DLVM-013-261104."
     },
     {
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Agua blanda: el expediente la exige en cuatro equipos y no tiene cómo producirla",
-      "detalle": "El Cuadro de Pre Instalaciones pide agua blanda para la unidad dental D-41 (folio 959) y para el destilador E-130, la lavadora E-210 y la planchadora E-54 (folio 958), y la obra solo distribuye agua dura. Con la Consulta de Obra N° 07 (CARTA N° 158-2026) el Contratista propone un sistema centralizado. El INF-SUP-RC-EQ-DLVM-006-261107 da opinión favorable en lo que toca a equipamiento y anota que la propuesta no prevé el punto del E-54; Instalaciones Sanitarias y Estructuras de la supervisión se pronunciaron sobre lo suyo. El E-210 y el E-54 ya tienen ficha aprobada (INF-SUP-FT-EQ-DLVM-018-261111): la lavadora WS6-14 lleva punto de agua blanda de 3/4\" y la planchadora ofertada es de llenado manual, sin punto de agua. Falta la ficha del E-130.",
+      "detalle": "El Cuadro de Pre Instalaciones pide agua blanda para la unidad dental D-41 (folio 959) y para el destilador E-130, la lavadora E-210 y la planchadora E-54 (folio 958), y la obra solo distribuye agua dura. Con la Consulta de Obra N° 07 (CARTA N° 158-2026) el Contratista propone un sistema centralizado. El INF-SUP-RC-EQ-DLVM-006-261107 da opinión favorable en lo que toca a equipamiento y anota que la propuesta no prevé el punto del E-54; Instalaciones Sanitarias y Estructuras de la supervisión se pronunciaron sobre lo suyo. El E-210 y el E-54 ya tienen ficha aprobada (INF-SUP-FT-EQ-DLVM-018-261111): la lavadora WS6-14 lleva punto de agua blanda de 3/4\" y la planchadora ofertada es de llenado manual, sin punto de agua. Falta la ficha del E-130. La lámina A-03 de la CARTA N° 226-2026 ya recomienda un punto de agua blanda para el E-54.",
       "accion": "Trasladar los pronunciamientos a la Entidad para su trámite con el Proyectista. Con la planchadora ofertada, el punto de agua blanda del E-54 no es necesario; la decisión sobre ese punto corresponde a Instalaciones Sanitarias."
     },
     {
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Lavandería: la potencia supera el expediente y la pre instalación espera a IIEE e IISS",
-      "detalle": "El INF-SUP-FT-EQ-DLVM-018-261111 aprobó las fichas del E-54, el E-56 y el E-210 y, de manera documentaria, el plano EQ-06-01. La secadora TD6-14 declara 14,5 kW frente a 8 kW y la lavadora WS6-14, 10,4 kW frente a 7,5 kW; la planchadora es monofásica de 220 V. El especialista eléctrico del Contratista replanteó el tablero TES-4 y declara que el Contratista asume el cambio. Equipamiento no responde por interferencias con las demás instalaciones.",
-      "accion": "Trasladar a los especialistas de Instalaciones Eléctricas e Instalaciones Sanitarias de la supervisión el plano, los cuadros y los Informes N° 015-2026/E-IME-VNTC-ICM y N° 012-2026/E-IISS-MEID-ICM, y verificar que el Contratista compatibilice el plano antes de ejecutar."
+      "detalle": "El INF-SUP-FT-EQ-DLVM-018-261111 aprobó las fichas del E-54, el E-56 y el E-210 y, de manera documentaria, el plano EQ-06-01. La secadora TD6-14 declara 14,5 kW frente a 8 kW y la lavadora WS6-14, 10,4 kW frente a 7,5 kW; la planchadora es monofásica de 220 V. El especialista eléctrico del Contratista replanteó el tablero TES-4 y declara que el Contratista asume el cambio. Equipamiento no responde por interferencias con las demás instalaciones. El 18/12/2026 el INF-SUP-FT-EQ-DLVM-023-261218 aprobó de manera documentaria las láminas A-01 a A-04, que reemplazan al EQ-06-01. Falta precisar los puntos de agua blanda de la lavadora y el neutro de la secadora, y ubicar dos M-60, el M-6, el M-40 y el M-117.",
+      "accion": "Trasladar las láminas A-01 a A-04 a Instalaciones Eléctricas, Instalaciones Sanitarias, Arquitectura y Estructuras de la supervisión, y verificar que el Contratista las actualice y compatibilice antes de vaciar las bases."
     },
     {
       "nivel": "LEVE",
@@ -6846,7 +7084,7 @@
       "parcial": 152362.73,
       "fila": 12,
       "ficha": "APROBADA",
-      "obs": "APROBADA en la versión 2. Cumple los 43 requerimientos (100 %). El A02 se cierra con la declaración jurada y la nota del Anexo N° 1: el Q5 se entrega con la impresora térmica instalada. La pre instalación se aprueba de manera documentaria con la lámina PR-01 (folio 003), que desarrolla la unidad del Tópico de Emergencias; el Contratista la entrega a su ingeniero de campo y la valida con las demás especialidades, con las tres ubicaciones (folios 977, 975 y 974), la toma y el punto de datos del folio 959 y la carga del rack de pared del C02.",
+      "obs": "APROBADA en la versión 2. Cumple los 43 requerimientos (100 %). El A02 se cierra con la declaración jurada y la nota del Anexo N° 1: el Q5 se entrega con la impresora térmica instalada. La pre instalación se aprueba de manera documentaria con la lámina PR-01 (folio 003), que desarrolla la unidad del Tópico de Emergencias; el Contratista la entrega a su ingeniero de campo y la valida con las demás especialidades, con las tres ubicaciones (folios 977, 975 y 974), la toma y el punto de datos del folio 959 y la carga del rack de pared del C02. Plano de pre instalación (INF-SUP-FT-EQ-DLVM-024-261218): Plano aprobado de manera documentaria. Agrega la toma y los datos eléctricos a la lámina PR-01; falta definir en obra Dilatación, Observación, el punto de datos y el refuerzo.",
       "version": 2,
       "versiones": 2,
       "marca": "BIOLIGHT",
@@ -7542,7 +7780,7 @@
       "parcial": 54350.34,
       "fila": 31,
       "ficha": "APROBADA",
-      "obs": "APROBADA. Los 26 requerimientos acreditados. Constancias: el A06 se califica con el ancho exterior de 102 cm, con plataforma del colchón de 85 cm; la inclinación del asiento la da el Trendelenburg de ±14°; la batería del E02 es opcional para MESPA y se acredita con la declaración jurada.",
+      "obs": "APROBADA. Los 26 requerimientos acreditados. Constancias: el A06 se califica con el ancho exterior de 102 cm, con plataforma del colchón de 85 cm; la inclinación del asiento la da el Trendelenburg de ±14°; la batería del E02 es opcional para MESPA y se acredita con la declaración jurada. Plano de pre instalación (INF-SUP-FT-EQ-DLVM-024-261218): Plano de Sala de Partos aprobado de manera documentaria. Falta la altura del tomacorriente.",
       "version": 1,
       "versiones": 1,
       "marca": "MESPA",
@@ -7823,7 +8061,7 @@
       "parcial": 3073.89,
       "fila": 42,
       "ficha": "APROBADA",
-      "obs": "APROBADA en la versión 2. La hoja de MEDIMATIC declara acero LAF de 1 mm, acrílico de 3 mm y dos clips de acero inoxidable de 0,6 mm. Refuerzo de pared si va sobre drywall, a coordinar con la obra civil.",
+      "obs": "APROBADA en la versión 2. La hoja de MEDIMATIC declara acero LAF de 1 mm, acrílico de 3 mm y dos clips de acero inoxidable de 0,6 mm. Refuerzo de pared si va sobre drywall, a coordinar con la obra civil. Plano de pre instalación (INF-SUP-FT-EQ-DLVM-024-261218): Plano aprobado de manera documentaria como detalle típico. La ubicación de las tres unidades y el refuerzo para drywall se definen en obra.",
       "version": 2,
       "versiones": 2,
       "marca": "MEDIMATIC",
@@ -9331,7 +9569,7 @@
       "parcial": 44625.57,
       "fila": 88,
       "ficha": "APROBADA",
-      "obs": "APROBADA. 18 de 18. 10,4 kW frente al máximo de 7,5 kW: carga sujeta a la validación de IIEE. Pre instalación aprobada de manera documentaria (plano EQ-06-01).",
+      "obs": "APROBADA. 18 de 18. 10,4 kW frente al máximo de 7,5 kW: carga sujeta a la validación de IIEE. Pre instalación aprobada de manera documentaria (plano EQ-06-01). Plano de pre instalación (INF-SUP-FT-EQ-DLVM-023-261218): Láminas A-01 y A-04 aprobadas de manera documentaria. Se precisa el número de puntos de agua blanda: la lámina dibuja dos y la leyenda dice uno.",
       "version": 1,
       "versiones": 1,
       "marca": "ELECTROLUX",
@@ -9363,7 +9601,7 @@
       "parcial": 15486.58,
       "fila": 89,
       "ficha": "APROBADA",
-      "obs": "APROBADA. 10 de 10. 220 V monofásico, 2,325 kW, conexión sujeta a IIEE. Pre instalación aprobada de manera documentaria (plano EQ-06-01).",
+      "obs": "APROBADA. 10 de 10. 220 V monofásico, 2,325 kW, conexión sujeta a IIEE. Pre instalación aprobada de manera documentaria (plano EQ-06-01). Plano de pre instalación (INF-SUP-FT-EQ-DLVM-023-261218): Lámina A-03 aprobada de manera documentaria. El punto de agua blanda es una recomendación del proveedor y lo define Instalaciones Sanitarias.",
       "version": 1,
       "versiones": 1,
       "marca": "BATTISTELLA",
@@ -9395,7 +9633,7 @@
       "parcial": 29197.3,
       "fila": 90,
       "ficha": "APROBADA",
-      "obs": "APROBADA. 15 de 15. 14,5 kW frente al máximo de 8 kW: carga sujeta a la validación de IIEE. Pre instalación aprobada de manera documentaria (plano EQ-06-01).",
+      "obs": "APROBADA. 15 de 15. 14,5 kW frente al máximo de 8 kW: carga sujeta a la validación de IIEE. Pre instalación aprobada de manera documentaria (plano EQ-06-01). Plano de pre instalación (INF-SUP-FT-EQ-DLVM-023-261218): Lámina A-02 aprobada de manera documentaria. El neutro y la protección de la acometida se precisan con Instalaciones Eléctricas.",
       "version": 1,
       "versiones": 1,
       "marca": "ELECTROLUX",
@@ -11112,7 +11350,7 @@
       "parcial": 5630.75,
       "fila": 149,
       "ficha": "APROBADA",
-      "obs": "APROBADA. Los 5 requerimientos acreditados con la ficha de ACEROS INOXIDABLES PIURA, fabricación nacional; espesores, materiales y dimensiones se verifican en la recepción. Mejora aceptada en el A02: acero inoxidable de 1 mm en lugar de acero LAF. Pre instalación: refuerzo en la pared si va sobre drywall (folio 957); la ubicación de las veinticinco perchas se coordina con la obra civil antes de cerrar los tabiques.",
+      "obs": "APROBADA. Los 5 requerimientos acreditados con la ficha de ACEROS INOXIDABLES PIURA, fabricación nacional; espesores, materiales y dimensiones se verifican en la recepción. Mejora aceptada en el A02: acero inoxidable de 1 mm en lugar de acero LAF. Pre instalación: refuerzo en la pared si va sobre drywall (folio 957); la ubicación de las veinticinco perchas se coordina con la obra civil antes de cerrar los tabiques. Plano de pre instalación (INF-SUP-FT-EQ-DLVM-024-261218): Plano aprobado de manera documentaria, con refuerzo de madera para drywall. La ubicación de las veinticinco unidades se marca en obra.",
       "version": 1,
       "versiones": 1,
       "marca": "NACIONAL",
@@ -12577,11 +12815,11 @@
       "descripcion": "Pronunciamiento sobre cada informe o carta del Contratista que lo requiera.",
       "metrica": {
         "etiqueta": "Cartas contestadas",
-        "hecho": 28,
-        "total": 28,
+        "hecho": 30,
+        "total": 30,
         "unidad": "cartas"
       },
-      "nota": "Los 28 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-022 del 05/12/2026, sobre la CARTA N° 207-2026, con siete levantamientos. Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-022 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
+      "nota": "Los 30 informes recibidos del Contratista tienen pronunciamiento emitido; los últimos, el FT-023 y el FT-024 del 18/12/2026, sobre las CARTAS N° 226 y 227-2026, con planos de pre instalación. Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-024 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
@@ -12611,7 +12849,7 @@
         "total": 54,
         "unidad": "códigos con preinstalación"
       },
-      "nota": "54 de los 179 códigos requieren alguna preinstalación —eléctrica, sanitaria, gases o comunicaciones— según el Cuadro de Pre-Instalaciones. Requiere planos del Contratista y visita a obra.",
+      "nota": "54 de los 179 códigos requieren alguna preinstalación —eléctrica, sanitaria, gases o comunicaciones— según el Cuadro de Pre-Instalaciones. Requiere planos del Contratista y visita a obra. Ocho códigos tienen plano aprobado de manera documentaria: D-18, D-41, D-148, E-54, E-56, E-210, M-9 y M-152. Falta validarlos en obra.",
       "responsable": "Contratista ICM S.A. / Supervisión"
     },
     {
