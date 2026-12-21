@@ -1,7 +1,7 @@
 {
   "_lea_esto": "Respaldo y datos de fondo del panel CS PARACHIQUE. El estado de las fichas técnicas ya NO se gobierna aquí: manda la hoja «2 SEGUIMIENTO» del Drive, y las observaciones a fichas, la hoja «3 OBSERVACIONES». Lo que se edite aquí para un código que la hoja mencione, la hoja lo sobrescribe. Todo lo demás —etapas, documentos, expediente, presupuesto, valorización— sí se edita aquí. No edite los dashboard.html a mano: se regeneran y se pierde el cambio.",
   "meta": {
-    "actualizado": "2026-12-18",
+    "actualizado": "2026-12-21",
     "proyecto": "Mejoramiento de los Servicios de Salud del Establecimiento de Salud Parachique",
     "cui": "2571750",
     "ubicacion": "Distrito y provincia de Sechura — Piura",
@@ -1926,6 +1926,62 @@
         "Mobiliario administrativo"
       ],
       "honorarioNeto": 500
+    },
+    {
+      "id": "CT-IN-032",
+      "flujo": "RECIBIDA",
+      "clase": "INFORME DEL CONTRATISTA",
+      "etapa": "E3",
+      "codigo": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+      "fecha": "2026-12-18",
+      "contraparte": "INGENIERÍA CIVIL MONTAJES S.A. (ICM) — Contratista de obra",
+      "asunto": "Levantamiento de las observaciones del V-1 y del D-104, y cambio de modelo del D-216.",
+      "estado": "ATENDIDA",
+      "numeral": "2.3",
+      "membrete": false,
+      "respondidaPor": "INF-SUP-FT-EQ-DLVM-025-261221",
+      "detalle": "Informe N° 032 del 18/12/2026, del Ing. Juan Carlos Augusto Mendiola Florez (CIP 201412), suscrito también por el Residente de Obra Ing. Luis Enrique Santisteban Romero (CIP 81329). 36 folios. Recibida por la Jefatura el 21/12/2026 a las 08:30 h y subida a la carpeta de Drive de cartas pendientes ese día a las 09:35 h. V-1: seis folios de la camilla; D-104: Mindray BeneFusion eVP; D-216: SU LEE RC-100. No presenta códigos nuevos.",
+      "archivo": "CARTA N 229-2026 ICM - Informe 032 - Levantamiento de observaciones de fichas.pdf",
+      "ruta": "3.Sustentos\\",
+      "url": null,
+      "drive": {
+        "sustento": "17sebZLjvgE0-Odb6mvAvxnoqIX4YAZlT"
+      },
+      "areas": [
+        "Vehículos",
+        "Equipos biomédicos",
+        "Equipos complementarios"
+      ]
+    },
+    {
+      "id": "PR-037",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "etapa": "E3",
+      "codigo": "INF-SUP-FT-EQ-DLVM-025-261221",
+      "fecha": "2026-12-21",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe de Validación de Fichas Técnicas N° 025 — V-1, D-104 y cambio de modelo del D-216.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.3",
+      "membrete": true,
+      "responde": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+      "detalle": "Se APRUEBAN el V-1 en la versión 2 (camilla tipo M RED LEAF YDC-3G, con carta del fabricante y la YY/T 1638.1-2019) y el D-104 en la versión 3 (Mindray BeneFusion eVP, A10 por equivalencia de finalidad: bloqueo de la puerta). El D-216 queda OBSERVADO en la versión 2: el RC-100 trae cuchilla de 100 mm frente a 4 a 6\"; el RC-110 de la misma serie cumple. 265 de 266 (99,6 %).",
+      "archivo": "INF-SUP-FT-EQ-DLVM-025-261221_INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\3.Informe de repsuestas\\FT-025-261221\\",
+      "url": null,
+      "drive": {
+        "informe": "1ky5LyMkiKf-GbjZ5zhPjGxTs9jY_32Eu",
+        "pdf": "15P2Uft_2BGUdpxFGBPfNfHoRXNX-mP-E",
+        "firmado": "1p9PsWscLd3PUzWpSqI7HJaMrWzayPJPj",
+        "sustento": "1E4gwx9uCWB8ktdJDGL-W8TGj1YQmgVSH"
+      },
+      "areas": [
+        "Vehículos",
+        "Equipos biomédicos",
+        "Equipos complementarios"
+      ],
+      "honorarioNeto": 500
     }
   ],
   "expediente": {
@@ -3844,7 +3900,7 @@
           "equipo": "D-104 — Bomba de infusión de 1 canales",
           "materia": "OBSERVADA. 17 de 18. La puerta abierta figura como aviso y no como alarma audiovisual. El rango de 0,1 a 2000 ml/h se aprueba con el manual de operación; el máximo de 1200 ml/h del manual de servicio no rige.",
           "nivel": "LEVE",
-          "estado": "Absuelta con el INF-SUP-FT-EQ-DLVM-019-261117: la observación del A10 sigue abierta en ese informe",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-025-261221: ficha aprobada en la versión 3 (Mindray BeneFusion eVP)",
           "ubicacion": "Bloque D-104 del Informe N° 008",
           "extremos": 1,
           "codigos": [
@@ -6067,7 +6123,7 @@
           "equipo": "D-104 — Bomba de infusión de 1 canales",
           "materia": "OBSERVADA en la versión 2. 17 de 18. El manual de servicio clasifica la falla de puerta como advertencia, y el bloqueo de la puerta durante la infusión solo lo afirma el Contratista.",
           "nivel": "LEVE",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-025-261221: ficha aprobada en la versión 3 (Mindray BeneFusion eVP)",
           "ubicacion": "Bloque D-104 del Informe N° 026",
           "extremos": 1,
           "codigos": [
@@ -6365,7 +6421,7 @@
           "equipo": "V-1 — Ambulancia Rural Tipo I",
           "materia": "Camilla A01: la RED LEAF YDC-3G es tipo M, que admite el A10, pero falta el respaldo de que es mejor y más segura que la de tijera. D01 (ensayo de 31 J) y fijación vertical lateral de la camilla, antes de la recepción.",
           "nivel": "SUSTANCIAL",
-          "estado": "Por absolver",
+          "estado": "Subsanada con el INF-SUP-FT-EQ-DLVM-025-261221: ficha aprobada en la versión 2",
           "ubicacion": "Folios 075, 072 y 073 del Informe N° 027",
           "extremos": 1,
           "codigos": [
@@ -6619,6 +6675,64 @@
           "fuente": "Validación de planos"
         }
       ]
+    },
+    {
+      "informe": "INF-SUP-FT-EQ-DLVM-025-261221",
+      "documentoAbsuelto": "INFORME N° 032-2026/JCAMF-EQH (18/12/2026) — CARTA N° 229-2026, 36 folios",
+      "materia": "Levantamiento de las observaciones del V-1 y del D-104, y cambio de modelo del D-216",
+      "observaciones": 1,
+      "extremos": 1,
+      "confirmadas": 1,
+      "trasladadas": 0,
+      "yaAbsueltas": 0,
+      "codigoEvaluado": "3 códigos",
+      "tipo": "FICHA",
+      "resultado": "V-1 APROBADA (v2), D-104 APROBADA (v3) y D-216 OBSERVADA (v2); 265 de 266 (99,6 %).",
+      "naturaleza": "Quinto levantamiento en lote. Cierra las dos observaciones que quedaban en el catálogo: la camilla del V-1, con respaldo del fabricante, y la alarma de puerta del D-104, con el cambio a la Mindray eVP por equivalencia de finalidad. El D-216, aprobado en el FT-005, vuelve a observado porque su modelo se descontinuó y el reemplazo no llega a 4 pulgadas.",
+      "detalle": [
+        {
+          "obs": "OK",
+          "equipo": "V-1 — Ambulancia Rural Tipo I",
+          "materia": "Ficha aprobada en la versión 2. Camilla tipo M RED LEAF YDC-3G aprobada como mejora: carta del fabricante (Jiangsu Rixin) que la declara conforme a la YY/T 1638.1-2019 y más segura que la tijera; 18 posiciones por equivalencia (4 alturas y 6 posiciones). Antes de la recepción: fijación vertical lateral de la camilla (C04 y D04) y ensayo de 31 J de la estantería.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque V-1 del Informe N° 032",
+          "extremos": null,
+          "codigos": [
+            "V-1"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-025-261221",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "OK",
+          "equipo": "D-104 — Bomba de infusión de 1 canales",
+          "materia": "Ficha aprobada en la versión 3. Cambia a la Mindray BeneFusion eVP; se evaluaron de nuevo los 18 requerimientos. A10 por equivalencia de finalidad: la eVP no tiene alarma de puerta abierta, pero Mindray declara que bloquea la puerta durante la infusión y no inicia con la puerta abierta. El error de flujo depende del sensor de gotas, que va con cada bomba. El bloqueo se prueba en la recepción.",
+          "nivel": "LEVE",
+          "estado": "Conforme",
+          "ubicacion": "Bloque D-104 del Informe N° 032",
+          "extremos": null,
+          "codigos": [
+            "D-104"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-025-261221",
+          "fuente": "Validación de fichas técnicas"
+        },
+        {
+          "obs": "D-216",
+          "equipo": "D-216 — Cortadora electrica de gasas",
+          "materia": "OBSERVADA en la versión 2. El RC-280 aprobado en el FT-005 se descontinuó (carta de SU LEE del 07/12/2026) y se propone el RC-100, con cuchilla de 100 mm (3,94\") frente a 4 a 6\" del A02. La misma serie tiene el RC-110, de 110 mm. 9 de 10. La procura espera el modelo nuevo.",
+          "nivel": "LEVE",
+          "estado": "Por absolver",
+          "ubicacion": "Bloque D-216 del Informe N° 032",
+          "extremos": 1,
+          "codigos": [
+            "D-216"
+          ],
+          "origen": "INF-SUP-FT-EQ-DLVM-025-261221",
+          "fuente": "Validación de fichas técnicas"
+        }
+      ]
     }
   ],
   "valorizacion": {
@@ -6639,7 +6753,7 @@
       {
         "requisito": "Aprobación de las EETT por la Entidad",
         "estado": "PENDIENTE",
-        "nota": "46 asuntos siguen pendientes de pronunciamiento del Proyectista. De las fichas técnicas, 176 de 179 cuentan con aprobación de la Supervisión, que no sustituye la aprobación de las EETT por la Entidad."
+        "nota": "46 asuntos siguen pendientes de pronunciamiento del Proyectista. De las fichas técnicas, 177 de 179 cuentan con aprobación de la Supervisión, que no sustituye la aprobación de las EETT por la Entidad."
       },
       {
         "requisito": "Planos de preinstalación emitidos por el Contratista",
@@ -6696,11 +6810,11 @@
   },
   "alertas": [
     {
-      "nivel": "SUSTANCIAL",
+      "nivel": "LEVE",
       "reservada": false,
-      "titulo": "V-1 Ambulancia: ficha observada solo en la camilla",
-      "detalle": "El V-1 concentra S/ 346 833,33 y el carrozado de mayor plazo de fabricación. Su ficha llegó el 25/11/2026 con la CARTA N° 193-2026, doce días después de la S10. El FT-021 la deja OBSERVADA solo en el A01 de la camilla RED LEAF YDC-3G: falta el respaldo de que el tipo M es mejor y más seguro que la tijera. La cabina de PRFV se aprobó como mejora, sin consulta.",
-      "accion": "Autorizar la procura del chasis, la carrocería y los dieciséis equipos conformes. Antes de la recepción: ensayo de 31 J de la estantería y fijación vertical lateral de la camilla. El RC-005 ya dejó el deslinde por el plazo de fabricación."
+      "titulo": "V-1 Ambulancia: ficha aprobada, con dos condiciones antes de la recepción",
+      "detalle": "El V-1 concentra S/ 346 833,33 y el carrozado de mayor plazo de fabricación. El FT-021 lo dejó observado solo en la camilla; el FT-025 del 21/12/2026 lo aprueba en la versión 2: la camilla tipo M RED LEAF YDC-3G queda respaldada por la carta del fabricante, que la declara conforme a la YY/T 1638.1-2019. La cabina de PRFV se aprobó como mejora, sin consulta.",
+      "accion": "Autorizar la procura del V-1 completo. Antes de la recepción: fijación vertical lateral de la camilla (C04 y D04) y ensayo de 31 J de la estantería. Pedir la ficha consolidada con los seis folios nuevos."
     },
     {
       "nivel": "CRITICA",
@@ -6713,7 +6827,7 @@
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Plazo de participación vencido el 12/09/2026",
-      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veintiocho pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021, el FT-022, el FT-023 y el FT-024.",
+      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veintinueve pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021, el FT-022, el FT-023, el FT-024 y el FT-025.",
       "accion": "Formalizar con el CONSORCIO PARACHIQUE la ampliación del plazo de participación, para que los pronunciamientos posteriores al 12/09 queden amparados."
     },
     {
@@ -6778,6 +6892,13 @@
       "titulo": "D-213: el esterilizador de 45 L necesita un punto de 25 A, a validar por IIEE",
       "detalle": "El INF-SUP-FT-EQ-DLVM-019-261117 aprobó el GETIDY JN-45 con la cámara de 45 L como mejora. El fabricante fija 25 A y 5000 W a 220 V, que no admite el schuko de 16 A del expediente. El Contratista asume la adecuación del punto eléctrico.",
       "accion": "Trasladar la carta de GETIDY al especialista de Instalaciones Eléctricas de la supervisión y obtener del especialista eléctrico del Contratista el replanteo del punto."
+    },
+    {
+      "nivel": "LEVE",
+      "reservada": false,
+      "titulo": "D-216: el modelo aprobado se descontinuó y el reemplazo queda observado",
+      "detalle": "SU LEE dejó de fabricar la cortadora RC-280 aprobada en el FT-005. El FT-025 del 21/12/2026 observa el RC-100 propuesto en su lugar: su cuchilla mide 100 mm y el A02 pide de 4 a 6 pulgadas. El RC-110 de la misma serie, de 110 mm, cumple.",
+      "accion": "Requerir al Contratista la ficha del RC-110 u otro modelo con cuchilla de 4 a 6 pulgadas."
     }
   ],
   "protocoloRespuesta": [
@@ -6870,20 +6991,20 @@
       "pu": 9934.15,
       "parcial": 39736.59,
       "fila": 6,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA en la versión 2. 17 de 18. El manual de servicio clasifica la falla de puerta como advertencia, y el bloqueo de la puerta durante la infusión solo lo afirma el Contratista.",
-      "version": 2,
-      "versiones": 2,
-      "marca": "MEDCAPTAIN",
-      "modelo": "HP-60",
-      "fabricante": null,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 3. Cambia a la Mindray BeneFusion eVP; se evaluaron de nuevo los 18 requerimientos. A10 por equivalencia de finalidad: la eVP no tiene alarma de puerta abierta, pero Mindray declara que bloquea la puerta durante la infusión y no inicia con la puerta abierta. El error de flujo depende del sensor de gotas, que va con cada bomba. El bloqueo se prueba en la recepción.",
+      "version": 3,
+      "versiones": 3,
+      "marca": "MINDRAY",
+      "modelo": "BeneFusion eVP",
+      "fabricante": "Shenzhen Mindray Scientific Co., Ltd. (China)",
       "verificacionWeb": "zonemedical.com.au (01/10/2026): HP-60 de 0,10 a 2000 ml/h con equipo de 20 gotas/ml.",
-      "cartaContratista": "CARTA N° 175-2026 / INFORME N° 026-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-019-261117",
-      "queFalta": "Carta de MEDCAPTAIN que declare el bloqueo de la puerta durante la infusión y el aviso sonoro y visual de su apertura o falla, o un modelo con alarma de puerta abierta.",
+      "cartaContratista": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-025-261221",
+      "queFalta": null,
       "itemsEvaluados": 18,
-      "itemsPendientes": "A10",
-      "fechaEntrega": "2026-11-17",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-18",
       "historial": [
         {
           "version": 1,
@@ -6898,6 +7019,13 @@
           "carta": "CARTA N° 175-2026 / INFORME N° 026-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-019-261117",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 3,
+          "fecha": "2026-12-18",
+          "carta": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-025-261221",
+          "resultado": "APROBADA"
         }
       ]
     },
@@ -9394,20 +9522,20 @@
       "pu": 9854.37,
       "parcial": 9854.37,
       "fila": 83,
-      "ficha": "APROBADA",
-      "obs": "APROBADA. Los 10 requerimientos acreditados. La cuchilla circular, opcional en el catálogo, la obliga la declaración jurada con dos de repuesto. Doble aislamiento: no se le exige toma a tierra.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "OBSERVADA",
+      "obs": "OBSERVADA en la versión 2. El RC-280 aprobado en el FT-005 se descontinuó (carta de SU LEE del 07/12/2026) y se propone el RC-100, con cuchilla de 100 mm (3,94\") frente a 4 a 6\" del A02. La misma serie tiene el RC-110, de 110 mm. 9 de 10. La procura espera el modelo nuevo.",
+      "version": 2,
+      "versiones": 2,
       "marca": "SU LEE",
-      "modelo": "RC-280",
-      "fabricante": null,
+      "modelo": "RC-100",
+      "fabricante": "SU LEE MACHINE IND. CO., LTD. (Taiwán)",
       "verificacionWeb": null,
-      "cartaContratista": "CARTA N° 111-2026 / INFORME N° 010-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-005-261014",
-      "queFalta": null,
+      "cartaContratista": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-025-261221",
+      "queFalta": "Ficha del SU LEE RC-110 (cuchilla de 110 mm), en versión de 220 V, con carta de SU LEE que lo declare en fabricación y declaración jurada del proveedor; u otro modelo con cuchilla de 4 a 6 pulgadas.",
       "itemsEvaluados": 10,
-      "itemsPendientes": null,
-      "fechaEntrega": "2026-10-13",
+      "itemsPendientes": "A02",
+      "fechaEntrega": "2026-12-18",
       "historial": [
         {
           "version": 1,
@@ -9415,6 +9543,13 @@
           "carta": "CARTA N° 111-2026 / INFORME N° 010-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-005-261014",
           "resultado": "APROBADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-18",
+          "carta": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-025-261221",
+          "resultado": "OBSERVADA"
         }
       ]
     },
@@ -12753,20 +12888,20 @@
       "pu": 346833.33,
       "parcial": 346833.33,
       "fila": 198,
-      "ficha": "OBSERVADA",
-      "obs": "OBSERVADA. 237 de 238. Camilla A01: la RED LEAF YDC-3G es tipo M (lo admite el A10) y no de tijera; la ventaja la afirma el carrocero, sin respaldo del fabricante, ensayo ni norma. Cabina de PRFV sobre jaula de acero galvanizado aprobada como mejora (INTRAUNAC e ISO 9001:2015), sin consulta; A06 (1GD), A10 (6MT) y A16 (escape a la derecha, hacia abajo) por equivalencia. D01 (ensayo de 31 J) y fijación vertical lateral (C04 y D04) antes de la recepción.",
-      "version": 1,
-      "versiones": 1,
+      "ficha": "APROBADA",
+      "obs": "APROBADA en la versión 2. Camilla tipo M RED LEAF YDC-3G aprobada como mejora: carta del fabricante (Jiangsu Rixin) que la declara conforme a la YY/T 1638.1-2019 y más segura que la tijera; 18 posiciones por equivalencia (4 alturas y 6 posiciones). Antes de la recepción: fijación vertical lateral de la camilla (C04 y D04) y ensayo de 31 J de la estantería.",
+      "version": 2,
+      "versiones": 2,
       "marca": "TOYOTA",
       "modelo": "HILUX 4X4 C/S CHASIS 1GD · carrocería MACROMEDICA S.A.",
       "fabricante": "Toyota (chasis) · MACROMEDICA S.A. (carrocería, Lima)",
       "verificacionWeb": "Consulta del 25/11/2026: no se halló ficha pública del RED LEAF YDC-3G con 50 kg y 181 kg. La antena PCTEL MAXRAD MHB5800 se publica como 5/8 de onda, 144-174 MHz, 3 dB y 200 W.",
-      "cartaContratista": "CARTA N° 193-2026 / INFORME N° 027-2026/JCAMF-EQH",
-      "informeSupervision": "INF-SUP-FT-EQ-DLVM-021-261125",
-      "queFalta": "Camilla A01: documento del fabricante o de un tercero (ensayo o certificado EN 1865-1 u otra norma de camillas de ambulancia, o informe técnico) que acredite que el YDC-3G es mejor y más seguro que la camilla de tijera, o una camilla de tijera que cumpla las demás líneas. Antes de la recepción: ensayo de impacto de 31 J de la estantería y fijación vertical lateral de la camilla.",
+      "cartaContratista": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+      "informeSupervision": "INF-SUP-FT-EQ-DLVM-025-261221",
+      "queFalta": null,
       "itemsEvaluados": 238,
-      "itemsPendientes": "Camilla A01",
-      "fechaEntrega": "2026-11-24",
+      "itemsPendientes": null,
+      "fechaEntrega": "2026-12-18",
       "historial": [
         {
           "version": 1,
@@ -12774,6 +12909,13 @@
           "carta": "CARTA N° 193-2026 / INFORME N° 027-2026/JCAMF-EQH",
           "informe": "INF-SUP-FT-EQ-DLVM-021-261125",
           "resultado": "OBSERVADA"
+        },
+        {
+          "version": 2,
+          "fecha": "2026-12-18",
+          "carta": "CARTA N° 229-2026 / INFORME N° 032-2026/JCAMF-EQH",
+          "informe": "INF-SUP-FT-EQ-DLVM-025-261221",
+          "resultado": "APROBADA"
         }
       ]
     }
@@ -12815,11 +12957,11 @@
       "descripcion": "Pronunciamiento sobre cada informe o carta del Contratista que lo requiera.",
       "metrica": {
         "etiqueta": "Cartas contestadas",
-        "hecho": 30,
-        "total": 30,
+        "hecho": 31,
+        "total": 31,
         "unidad": "cartas"
       },
-      "nota": "Los 30 informes recibidos del Contratista tienen pronunciamiento emitido; los últimos, el FT-023 y el FT-024 del 18/12/2026, sobre las CARTAS N° 226 y 227-2026, con planos de pre instalación. Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-024 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
+      "nota": "Los 31 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-025 del 21/12/2026, sobre la CARTA N° 229-2026 (V-1, D-104 y D-216). Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-025 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
@@ -12830,11 +12972,11 @@
       "descripcion": "Aprobación de la ficha técnica de cada código de equipo del expediente.",
       "metrica": {
         "etiqueta": "Fichas técnicas aprobadas",
-        "hecho": 176,
+        "hecho": 177,
         "total": 179,
         "unidad": "códigos"
       },
-      "nota": "178 de 179 códigos presentados: 176 aprobados, 0 aprobados parcialmente, 2 observados (D-104 y V-1) y 0 que no cumplen. Completas todas las semanas salvo la S6, donde falta el E-130. Queda 1 por presentar.",
+      "nota": "178 de 179 códigos presentados: 177 aprobados, 0 aprobados parcialmente, 1 observado (D-216, por cambio de modelo) y 0 que no cumplen. Completas todas las semanas salvo la S6, donde falta el E-130. Queda 1 por presentar.",
       "responsable": "Contratista ICM S.A."
     },
     {
