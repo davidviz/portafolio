@@ -1982,6 +1982,58 @@
         "Equipos complementarios"
       ],
       "honorarioNeto": 500
+    },
+    {
+      "id": "CT-IN-033",
+      "flujo": "RECIBIDA",
+      "clase": "INFORME DEL CONTRATISTA",
+      "etapa": "E3",
+      "codigo": "CARTA N° 230-2026 / INFORME N° 033-2026/JCAMF-EQH",
+      "fecha": "2026-12-21",
+      "contraparte": "INGENIERÍA CIVIL MONTAJES S.A. (ICM) — Contratista de obra",
+      "asunto": "Consulta de Obra N° 09: diseño exterior y distintivos de la ambulancia V-1.",
+      "estado": "ATENDIDA",
+      "numeral": "2.3",
+      "membrete": false,
+      "respondidaPor": "INF-SUP-RC-EQ-DLVM-007-261221",
+      "detalle": "Informe N° 033 del 21/12/2026, del Ing. Juan Carlos Augusto Mendiola Florez (CIP 201412), suscrito también por el Residente de Obra Ing. Luis Enrique Santisteban Romero (CIP 81329). 06 folios. Recibida por la Jefatura el 21/12/2026 a las 14:55 h y subida a la carpeta de Drive de cartas pendientes a las 15:09 h. Pide definir el diseño del C09 y adjunta una propuesta en cuatro vistas (folios 003 y 002).",
+      "archivo": "CARTA N 230-2026 ICM - Informe 033 - Consulta de Obra 09 distintivos ambulancia V-1.pdf",
+      "ruta": "3.Sustentos\\",
+      "url": null,
+      "drive": {
+        "sustento": "10A4S4SGZz_Oa9vW_HKGkaLRcjj9Z7SYI"
+      },
+      "areas": [
+        "Vehículos"
+      ]
+    },
+    {
+      "id": "PR-038",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "etapa": "E3",
+      "codigo": "INF-SUP-RC-EQ-DLVM-007-261221",
+      "fecha": "2026-12-21",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe de Respuesta a Consultas del Contratista N° 007 — Consulta de Obra N° 09, diseño exterior y distintivos del V-1.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.3",
+      "membrete": true,
+      "responde": "CARTA N° 230-2026 / INFORME N° 033-2026/JCAMF-EQH",
+      "detalle": "El ítem C09 (folio 1023) deja el diseño de pintura y ploteo a la Entidad. Se eleva la propuesta del Contratista con opinión técnica favorable, para que la Entidad la apruebe o entregue la suya y defina nombre, logotipos y colores. El Contratista debe agregar la vista del techo, indicar el material reflectivo, aclarar la puerta lateral derecha y adjuntar el Anexo 01 de la NTS N° 051. La procura del V-1 no se detiene; el ploteo sí espera.",
+      "archivo": "INF-SUP-RC-EQ-DLVM-007-261221_INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\3.Informe de repsuestas\\007-261221\\",
+      "url": null,
+      "drive": {
+        "informe": "1zCEqmDVPr7BIQCZ6P2axh-jyiMGOMEJ-",
+        "pdf": "1feIhaj1hTB2SKMlLhwFO5Dm9xaBBdWy7",
+        "firmado": "1oSTvahr2dCZrUB2LTL1jXXjEr3x9ipT7",
+        "sustento": "1iM7yINpg9OCSOaSSpAzrcfTYzr8xLh51"
+      },
+      "areas": [
+        "Vehículos"
+      ],
+      "honorarioNeto": 500
     }
   ],
   "expediente": {
@@ -6733,6 +6785,38 @@
           "fuente": "Validación de fichas técnicas"
         }
       ]
+    },
+    {
+      "informe": "INF-SUP-RC-EQ-DLVM-007-261221",
+      "documentoAbsuelto": "INFORME N° 033-2026/JCAMF-EQH (21/12/2026) — CARTA N° 230-2026, 06 folios",
+      "materia": "Consulta de Obra N° 09 — diseño exterior y distintivos del V-1",
+      "observaciones": 1,
+      "extremos": 2,
+      "confirmadas": 1,
+      "trasladadas": 1,
+      "yaAbsueltas": 0,
+      "detalle": [
+        {
+          "obs": "09",
+          "equipo": "V-1 — diseño exterior y distintivos",
+          "materia": "El C09 deja el diseño a la Entidad. Se eleva la propuesta del Contratista con opinión favorable; faltan el techo, el material reflectivo, aclarar la puerta lateral derecha y el Anexo 01 de la NTS N° 051.",
+          "nivel": "LEVE",
+          "estado": "Por absolver",
+          "ubicacion": "EETT del V-1, ítem C09, folio 1023, frente a la propuesta (folios 003 y 002 de la carta)",
+          "extremos": 2,
+          "confirmadas": 1,
+          "trasladadas": 1,
+          "yaAbsueltas": 0,
+          "codigos": [
+            "V-1"
+          ],
+          "origen": "INF-SUP-RC-EQ-DLVM-007-261221",
+          "fuente": "Pronunciamiento sobre consultas del Contratista"
+        }
+      ],
+      "codigoEvaluado": "V-1",
+      "tipo": "CONSULTAS",
+      "naturaleza": "Consulta por un dato que el expediente reserva a la Entidad. No modifica la ficha aprobada ni detiene la procura; la pintura y el ploteo esperan la respuesta."
     }
   ],
   "valorizacion": {
@@ -6827,7 +6911,7 @@
       "nivel": "SUSTANCIAL",
       "reservada": false,
       "titulo": "Plazo de participación vencido el 12/09/2026",
-      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron veintinueve pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021, el FT-022, el FT-023, el FT-024 y el FT-025.",
+      "detalle": "La propuesta fija 60 días calendario desde el inicio de servicio del 14/07/2026, de modo que el plazo venció el 12/09/2026. Con posterioridad se emitieron treinta pronunciamientos: el RC-004, el AP-001, el FT-001, el FT-002, el RC-005, el FT-003, el FT-004, el FT-005, el FT-006, el FT-007, el FT-008, el FT-009, el FT-010, el FT-011, el FT-012, el FT-013, el FT-014, el RC-006, el FT-015, el FT-016, el FT-017, el FT-018, el FT-019, el FT-020, el FT-021, el FT-022, el FT-023, el FT-024, el FT-025 y el RC-007.",
       "accion": "Formalizar con el CONSORCIO PARACHIQUE la ampliación del plazo de participación, para que los pronunciamientos posteriores al 12/09 queden amparados."
     },
     {
@@ -6899,6 +6983,13 @@
       "titulo": "D-216: el modelo aprobado se descontinuó y el reemplazo queda observado",
       "detalle": "SU LEE dejó de fabricar la cortadora RC-280 aprobada en el FT-005. El FT-025 del 21/12/2026 observa el RC-100 propuesto en su lugar: su cuchilla mide 100 mm y el A02 pide de 4 a 6 pulgadas. El RC-110 de la misma serie, de 110 mm, cumple.",
       "accion": "Requerir al Contratista la ficha del RC-110 u otro modelo con cuchilla de 4 a 6 pulgadas."
+    },
+    {
+      "nivel": "LEVE",
+      "reservada": false,
+      "titulo": "V-1: la Entidad debe definir el diseño exterior antes de la pintura",
+      "detalle": "El C09 (folio 1023) deja a la Entidad el diseño de pintura y ploteo. Con la Consulta de Obra N° 09 (CARTA N° 230-2026) el Contratista alcanza una propuesta; el INF-SUP-RC-EQ-DLVM-007-261221 la eleva con opinión favorable. Su vista derecha dibuja una puerta lateral que la ficha aprobada no tiene: si existe, se vuelve a revisar la salida de gases (A16).",
+      "accion": "Elevar la propuesta a la Entidad para que la apruebe o entregue la suya, y requerir al Contratista los cuatro puntos y la fecha de inicio de la pintura."
     }
   ],
   "protocoloRespuesta": [
@@ -12957,11 +13048,11 @@
       "descripcion": "Pronunciamiento sobre cada informe o carta del Contratista que lo requiera.",
       "metrica": {
         "etiqueta": "Cartas contestadas",
-        "hecho": 31,
-        "total": 31,
+        "hecho": 32,
+        "total": 32,
         "unidad": "cartas"
       },
-      "nota": "Los 31 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-025 del 21/12/2026, sobre la CARTA N° 229-2026 (V-1, D-104 y D-216). Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-025 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
+      "nota": "Los 32 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el RC-007 del 21/12/2026, sobre la Consulta de Obra N° 09 de la CARTA N° 230-2026 (distintivos del V-1). Hasta el FT-018 están entregados a la Jefatura; del FT-019 al FT-025 y el RC-007 están por entregar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
