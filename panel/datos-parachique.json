@@ -2088,6 +2088,32 @@
         "Equipos electromecánicos"
       ],
       "honorarioNeto": 500
+    },
+    {
+      "id": "PR-040",
+      "flujo": "EMITIDA",
+      "clase": "INFORME",
+      "codigo": "INF-SUP-MEN-EQ-DLVM-005-261223",
+      "fecha": "2026-12-23",
+      "contraparte": "Jefatura de Supervisión de Obra — Ing. Manuel Ricardo Torres Peche",
+      "asunto": "Informe Mensual de Supervisión N° 005 — diciembre de 2026.",
+      "estado": "POR ENTREGAR",
+      "numeral": "2.2",
+      "membrete": true,
+      "detalle": "Estado de la especialidad al 23/12/2026, periodo del 29/11 al 23/12. Las 179 fichas aprobadas, S/ 3,110,019.06. Lista 120 códigos con algo por entregar, definir o verificar, con su valor: siete no se reciben hasta cerrar su condición (S/ 560,919.18), seis esperan definiciones de pre instalación en obra (S/ 277,076.56), catorce se prueban o llegan con certificado y noventa y tres se cotejan. El Anexo N° 1 es una guía de verificación por código. Valorización S/ 0.00. Emitido el 23/12/2026, por entregar.",
+      "archivo": "INF-SUP-MEN-EQ-DLVM-005-261223_INFORME.docx + _INFORME_FIRMADO.pdf",
+      "ruta": "2.Informes Mensuales\\2.Informes Mensuales\\MEN-005-261223\\",
+      "url": null,
+      "etapa": "E2",
+      "drive": {
+        "informe": "1vnGBarFAQzbuYwWrb1matxoYrYpklRks",
+        "pdf": "1GlZGbjLYtGOgarOhgQoxkDYXPy5lUvI3",
+        "firmado": "1Pe8bRHWbfDX8dlOT9nWVMIT_wCfqErNN"
+      },
+      "areas": [
+        "Transversal / documental"
+      ],
+      "honorarioNeto": 1800
     }
   ],
   "expediente": {
@@ -6997,6 +7023,13 @@
       "titulo": "V-1 Ambulancia: ficha aprobada, con dos condiciones antes de la recepción",
       "detalle": "El V-1 concentra S/ 346 833,33 y el carrozado de mayor plazo de fabricación. El FT-021 lo dejó observado solo en la camilla; el FT-025 del 21/12/2026 lo aprueba en la versión 2: la camilla tipo M RED LEAF YDC-3G queda respaldada por la carta del fabricante, que la declara conforme a la YY/T 1638.1-2019. La cabina de PRFV se aprobó como mejora, sin consulta.",
       "accion": "Autorizar la procura del V-1 completo. Antes de la recepción: fijación vertical lateral de la camilla (C04 y D04) y ensayo de 31 J de la estantería. Pedir la ficha consolidada con los seis folios nuevos."
+    },
+    {
+      "nivel": "SUSTANCIAL",
+      "reservada": false,
+      "titulo": "Siete códigos no se reciben ni se valorizan hasta cerrar su condición",
+      "detalle": "V-1, D-213, E-210, E-56, E-130, E-54 e I-28 tienen ficha aprobada, pero les falta un documento o una aprobación. Suman S/ 560,919.18. Otros seis (D-18, M-152, D-41, M-10, M-9 y D-148), por S/ 277,076.56, esperan ubicaciones, puntos o refuerzos en obra.",
+      "accion": "Requerir los documentos con fecha y verificar cada código con el Anexo N° 1 del INF-SUP-MEN-EQ-DLVM-005-261223 antes de valorizarlo."
     },
     {
       "nivel": "CRITICA",
@@ -13164,7 +13197,7 @@
         "total": 33,
         "unidad": "cartas"
       },
-      "nota": "Los 33 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-026 del 23/12/2026, sobre la CARTA N° 233-2026 (E-130 y D-216), está por entregar. Hasta el FT-018 y del FT-023 al FT-025, con el RC-007, consta la fecha de entrega a la Jefatura; la del FT-019 al FT-022 está por registrar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre.",
+      "nota": "Los 33 informes recibidos del Contratista tienen pronunciamiento emitido; el último, el FT-026 del 23/12/2026, sobre la CARTA N° 233-2026 (E-130 y D-216), está por entregar. Hasta el FT-018 y del FT-023 al FT-025, con el RC-007, consta la fecha de entrega a la Jefatura; la del FT-019 al FT-022 está por registrar. El Informe Mensual N° 004, del 28/11/2026, resume noviembre. El Informe Mensual N° 005, del 23/12/2026, resume diciembre y reúne las condicionantes por equipo.",
       "responsable": "Supervisión de Equipamiento"
     },
     {
